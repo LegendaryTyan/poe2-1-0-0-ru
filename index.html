@@ -1,0 +1,2047 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Полный русский перевод патчноута Path of Exile 2 1.0.0 для китайской версии. Названия игровых сущностей сохранены на английском.">
+<title>Path of Exile 2 1.0.0 — Conquerors of Wraeclast</title>
+<style>
+:root { --bg:#0f0d0b; --panel:#17140f; --text:#d9d0c1; --muted:#9a8f7e; --gold:#c8a25a; --accent:#e3a34d; --line:#2d271e; --link:#8fb3d9; --kw:#b9a7e0; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 Georgia, "Iowan Old Style", "Palatino Linotype", serif; }
+header { padding:56px 20px 36px; text-align:center; background:radial-gradient(ellipse at top, #2a2116 0%, var(--bg) 70%); border-bottom:1px solid var(--line); }
+header .ver { color:var(--muted); letter-spacing:.2em; text-transform:uppercase; font-size:13px; }
+header h1 { margin:10px 0 6px; color:var(--gold); font-weight:normal; font-size:clamp(28px,5vw,44px); letter-spacing:.02em; }
+header .sub { color:var(--text); font-size:19px; }
+header .meta { color:var(--muted); font-size:13px; margin-top:14px; }
+.wrap { max-width:900px; margin:0 auto; padding:24px 20px 80px; }
+nav.toc { background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:16px 22px; margin:8px 0 28px; }
+nav.toc h2 { margin:0 0 8px; font-size:15px; border:0; padding:0; color:var(--muted); text-transform:uppercase; letter-spacing:.15em; }
+nav.toc ol { columns:2; column-gap:32px; margin:0; padding-left:22px; }
+nav.toc a { color:var(--text); text-decoration:none; }
+nav.toc a:hover { color:var(--accent); }
+h2 { color:var(--accent); font-weight:normal; font-size:26px; margin:48px 0 14px; padding-bottom:6px; border-bottom:1px solid var(--line); scroll-margin-top:16px; }
+h3 { color:var(--gold); font-weight:normal; font-size:20px; margin:28px 0 8px; }
+ul { padding-left:22px; margin:8px 0 16px; }
+li { margin:6px 0; }
+li::marker { color:var(--gold); }
+a.ent { color:var(--link); text-decoration:none; border-bottom:1px dotted rgba(143,179,217,.45); }
+a.kw { color:var(--kw); text-decoration:none; border-bottom:1px dotted rgba(185,167,224,.4); }
+a.ent:hover, a.kw:hover { border-bottom-style:solid; }
+.note { color:var(--muted); font-size:14px; border-left:3px solid var(--line); padding:4px 14px; margin:0 0 20px; }
+.top { position:fixed; right:18px; bottom:18px; background:var(--panel); border:1px solid var(--line); color:var(--muted); padding:6px 11px; border-radius:4px; text-decoration:none; font-size:13px; }
+footer { color:var(--muted); font-size:13px; text-align:center; padding:30px 20px 50px; border-top:1px solid var(--line); }
+@media (max-width:640px) { nav.toc ol { columns:1; } body { font-size:15px; } }
+
+article li > p { margin: 0; }
+article ul ul { margin: 6px 0; }
+nav.toc li { break-inside: avoid; }
+footer a, .note a { color: var(--link); }
+a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body id="top">
+<header>
+  <div class="ver">Path of Exile 2 · Версия 1.0.0</div>
+  <h1>Conquerors of Wraeclast</h1>
+  <div class="sub">Полный список изменений</div>
+  <div class="meta">Неофициальный перевод патчноута китайской версии Tencent</div>
+</header>
+<main class="wrap">
+  <p class="note">Описания переведены с китайского. Названия камней, предметов, классов Восхождения и других игровых сущностей приведены на английском. Часть названий новинок взята из предварительных материалов и может отличаться в международном клиенте. Символом † отмечены названия, для которых использован предварительный перевод.</p>
+  <nav class="toc" aria-label="Содержание">
+    <h2>Содержание</h2>
+    <ol>
+<li><a href="#s1">Кампания из шести актов</a></li>
+<li><a href="#s2">Новый контент и возможности</a></li>
+<li><a href="#s3">Лига Conquerors of Wraeclast</a></li>
+<li><a href="#s4">Изменения эндгейма</a></li>
+<li><a href="#s5">Изменения механик лиг</a></li>
+<li><a href="#s6">Общие изменения и улучшения</a></li>
+<li><a href="#s7">Изменения механик персонажа</a></li>
+<li><a href="#s8">Изменения Восхождений</a></li>
+<li><a href="#s9">Изменения дерева пассивных навыков</a></li>
+<li><a href="#s10">Изменения умений</a></li>
+<li><a href="#s11">Изменения камней поддержки</a></li>
+<li><a href="#s12">Изменения уникальных предметов</a></li>
+<li><a href="#s13">Изменения предметов</a></li>
+<li><a href="#s14">Изменения монстров</a></li>
+<li><a href="#s15">Изменения заданий</a></li>
+<li><a href="#s16">Изменения интерфейса</a></li>
+<li><a href="#s17">Изменения косметических предметов магазина</a></li>
+<li><a href="#s18">Исправления ошибок</a></li>
+    </ol>
+  </nav>
+  <article>
+<h2 id="s1" data-note="1">Кампания из шести актов</h2>
+<ul>
+<li><p data-note="2">В релизной версии появятся акты V и VI, в которых завершится сюжет Path of Exile 2. Вернитесь в опустошённый катастрофами Oriath, пробейтесь сквозь врагов и покончите с угрозой, которую представляют Twilight Order и the Beast.</p>
+</li>
+<li><p data-note="3">В актах V и VI можно исследовать более 24 областей. В каждой вас ждут свои открытия.</p>
+</li>
+<li><p data-note="4">Сразитесь с 18 новыми уникальными боссами и пройдите более 20 новых сражений с элитными редкими монстрами.</p>
+</li>
+</ul>
+<h2 id="s2" data-note="5">Новый контент и возможности</h2>
+<ul>
+<li><p data-note="6">Добавлен новый игровой класс <a class="ent" href="https://poe2db.tw/us/Duelist" target="_blank" rel="noopener">Duelist</a>.</p>
+</li>
+<li><p data-note="7">Добавлен новый игровой класс <a class="ent" href="https://poe2db.tw/us/Shadow" target="_blank" rel="noopener">Shadow</a>.</p>
+</li>
+<li><p data-note="8">У <a class="ent" href="https://poe2db.tw/us/Duelist" target="_blank" rel="noopener">Duelist</a> появилось два класса Восхождения — Knight и <a class="ent" href="https://poe2db.tw/us/Master-at-Arms" target="_blank" rel="noopener">Master-at-Arms</a>.</p>
+</li>
+<li><p data-note="9">У <a class="ent" href="https://poe2db.tw/us/Shadow" target="_blank" rel="noopener">Shadow</a> появилось два класса Восхождения — Assassin и <a class="ent" href="https://poe2db.tw/us/Infiltrator" target="_blank" rel="noopener">Infiltrator</a>.</p>
+</li>
+<li><p data-note="10">Добавлено более 40 новых базовых типов мечей.</p>
+</li>
+<li><p data-note="11">Добавлено более 20 новых базовых типов кинжалов.</p>
+</li>
+<li><p data-note="12">Добавлено более 20 новых базовых типов ловушек.</p>
+</li>
+<li><p data-note="13">Добавлено более 120 других новых базовых типов предметов.</p>
+</li>
+<li><p data-note="14">Добавлен новый предмет для установки в гнездо — Soul Core of Vizoma.</p>
+</li>
+<li><p data-note="15">Добавлен уникальный предмет — Call of the Abyss.</p>
+</li>
+<li><p data-note="16">Добавлен уникальный предмет — Aegis Aurora.</p>
+</li>
+<li><p data-note="17">Добавлен уникальный предмет — Agnar.</p>
+</li>
+<li><p data-note="18">Добавлен уникальный предмет — Ancestral Commander.</p>
+</li>
+<li><p data-note="19">Добавлен уникальный предмет — Ashcaller.</p>
+</li>
+<li><p data-note="20">Добавлен уникальный предмет — Belmond's Bandolier.</p>
+</li>
+<li><p data-note="21">Добавлен уникальный предмет — Belmond's Bane.</p>
+</li>
+<li><p data-note="22">Добавлен уникальный предмет — Bluetongue.</p>
+</li>
+<li><p data-note="23">Добавлен уникальный предмет — Bonemelt.</p>
+</li>
+<li><p data-note="24">Добавлен уникальный предмет — Conqueror's Edict.</p>
+</li>
+<li><p data-note="25">Добавлен уникальный предмет — Crimson Cradle.</p>
+</li>
+<li><p data-note="26">Добавлен уникальный предмет — Daresso's Hoodie.</p>
+</li>
+<li><p data-note="27">Добавлен уникальный предмет — Deathknell.</p>
+</li>
+<li><p data-note="28">Добавлен уникальный предмет — Death's Hand.</p>
+</li>
+<li><p data-note="29">Добавлен уникальный предмет — Domhan's Grudge.</p>
+</li>
+<li><p data-note="30">Добавлен уникальный предмет — Dreadroar.</p>
+</li>
+<li><p data-note="31">Добавлен уникальный предмет — Duskblight.</p>
+</li>
+<li><p data-note="32">Добавлен уникальный предмет — Edge of Convergence.</p>
+</li>
+<li><p data-note="33">Добавлен уникальный предмет — Elysium.</p>
+</li>
+<li><p data-note="34">Добавлен уникальный предмет — Ervig's Bane.</p>
+</li>
+<li><p data-note="35">Добавлен уникальный предмет — Feast of Decay.</p>
+</li>
+<li><p data-note="36">Добавлен уникальный предмет — Fell <a class="ent" href="https://poe2db.tw/us/Shadow" target="_blank" rel="noopener">Shadow</a>.</p>
+</li>
+<li><p data-note="37">Добавлен уникальный предмет — Fidelio†.</p>
+</li>
+<li><p data-note="38">Добавлен уникальный предмет — Fidelio†.</p>
+</li>
+<li><p data-note="39">Добавлен уникальный предмет — Gatebreaker.</p>
+</li>
+<li><p data-note="40">Добавлен уникальный предмет — Greenfang.</p>
+</li>
+<li><p data-note="41">Добавлен уникальный предмет — Hand of the Lord.</p>
+</li>
+<li><p data-note="42">Добавлен уникальный предмет — <a class="ent" href="https://poe2db.tw/us/Hand_of_Weeping_Black" target="_blank" rel="noopener">Hand of Weeping Black</a>.</p>
+</li>
+<li><p data-note="43">Добавлен уникальный предмет — Hiltless.</p>
+</li>
+<li><p data-note="44">Добавлен уникальный предмет — Hinekora's Will.</p>
+</li>
+<li><p data-note="45">Добавлен уникальный предмет — Into Exile.</p>
+</li>
+<li><p data-note="46">Добавлен уникальный предмет — Kaom's Roots.</p>
+</li>
+<li><p data-note="47">Добавлен уникальный предмет — Keeper's Offering.</p>
+</li>
+<li><p data-note="48">Добавлен уникальный предмет — Loyal Edge.</p>
+</li>
+<li><p data-note="49">Добавлен уникальный предмет — Moonhowl.</p>
+</li>
+<li><p data-note="50">Добавлен уникальный предмет — Nightstep.</p>
+</li>
+<li><p data-note="51">Добавлен уникальный предмет — Oro's Sacrifice.</p>
+</li>
+<li><p data-note="52">Добавлен уникальный предмет — Penitence.</p>
+</li>
+<li><p data-note="53">Добавлен уникальный предмет — Reach of Night.</p>
+</li>
+<li><p data-note="54">Добавлен уникальный предмет — Redbeak.</p>
+</li>
+<li><p data-note="55">Добавлен уникальный предмет — Regal Reins.</p>
+</li>
+<li><p data-note="56">Добавлен уникальный предмет — <a class="ent" href="https://poe2db.tw/us/Requiem" target="_blank" rel="noopener">Requiem</a>.</p>
+</li>
+<li><p data-note="57">Добавлен уникальный предмет — Riptide Hunter.</p>
+</li>
+<li><p data-note="58">Добавлен уникальный предмет — Sapping Rod.</p>
+</li>
+<li><p data-note="59">Добавлен уникальный предмет — Screaming Captive.</p>
+</li>
+<li><p data-note="60">Добавлен уникальный предмет — Seven-League Step.</p>
+</li>
+<li><p data-note="61">Добавлен уникальный предмет — Shattered Moon.</p>
+</li>
+<li><p data-note="62">Добавлен уникальный предмет — Shiverblade.</p>
+</li>
+<li><p data-note="63">Добавлен уникальный предмет — Siegebreaker.</p>
+</li>
+<li><p data-note="64">Добавлен уникальный предмет — Sorei's Radiance.</p>
+</li>
+<li><p data-note="65">Добавлен уникальный предмет — Sorrowveil.</p>
+</li>
+<li><p data-note="66">Добавлен уникальный предмет — Spikehail.</p>
+</li>
+<li><p data-note="67">Добавлен уникальный предмет — Stalwart Hymn.</p>
+</li>
+<li><p data-note="68">Добавлен уникальный предмет — The Celestial Embrace.</p>
+</li>
+<li><p data-note="69">Добавлен уникальный предмет — The Flame of Hope.</p>
+</li>
+<li><p data-note="70">Добавлен уникальный предмет — The Hallowed Reign.</p>
+</li>
+<li><p data-note="71">Добавлен уникальный предмет — The Honoured Dead.</p>
+</li>
+<li><p data-note="72">Добавлен уникальный предмет — The Kraken.</p>
+</li>
+<li><p data-note="73">Добавлен уникальный предмет — The Long River.</p>
+</li>
+<li><p data-note="74">Добавлен уникальный предмет — The Sands of Time.</p>
+</li>
+<li><p data-note="75">Добавлен уникальный предмет — The Thaumaturge's String.</p>
+</li>
+<li><p data-note="76">Добавлен уникальный предмет — The Wanderer.</p>
+</li>
+<li><p data-note="77">Добавлен уникальный предмет — The Watcher in the Dark.</p>
+</li>
+<li><p data-note="78">Добавлен уникальный предмет — Willowflame Greaves.</p>
+</li>
+<li><p data-note="79">Добавлен уникальный предмет — Windripper.</p>
+</li>
+<li><p data-note="80">Добавлен уникальный предмет — Winter's Bite.</p>
+</li>
+<li><p data-note="81">Добавлен уникальный предмет — Zaradi's Fury.</p>
+</li>
+<li><p data-note="82">Добавлено умение — Arcane <a class="ent" href="https://poe2db.tw/us/Parry" target="_blank" rel="noopener">Parry</a>.</p>
+</li>
+<li><p data-note="83">Добавлено умение — Blade of Thunder.</p>
+</li>
+<li><p data-note="84">Добавлено умение — Blade of Night.</p>
+</li>
+<li><p data-note="85">Добавлено умение — Blade Blast.</p>
+</li>
+<li><p data-note="86">Добавлено умение — Blade Vortex.</p>
+</li>
+<li><p data-note="87">Добавлено умение — Blind Fury.</p>
+</li>
+<li><p data-note="88">Добавлено умение — Bloodied Blade.</p>
+</li>
+<li><p data-note="89">Добавлено умение — Charged Slash.</p>
+</li>
+<li><p data-note="90">Добавлено умение — Cloak of Darkness.</p>
+</li>
+<li><p data-note="91">Добавлено умение — Cluster Trap.</p>
+</li>
+<li><p data-note="92">Добавлено умение — Cobra Lash.</p>
+</li>
+<li><p data-note="93">Добавлено умение — <a class="ent" href="https://poe2db.tw/us/Concussive_Trap" target="_blank" rel="noopener">Concussive Trap</a>.</p>
+</li>
+<li><p data-note="94">Добавлено умение — Contingency Plan.</p>
+</li>
+<li><p data-note="95">Добавлено умение — Cyclone.</p>
+</li>
+<li><p data-note="96">Добавлено умение — Detonate.</p>
+</li>
+<li><p data-note="97">Добавлено умение — Duplicity.</p>
+</li>
+<li><p data-note="98">Добавлено умение — Earthrend.</p>
+</li>
+<li><p data-note="99">Добавлено умение — Echoing Strikes.</p>
+</li>
+<li><p data-note="100">Добавлено умение — Eclipse.</p>
+</li>
+<li><p data-note="101">Добавлено умение — Electrocution Trap.</p>
+</li>
+<li><p data-note="102">Добавлено умение — Swift Thrust.</p>
+</li>
+<li><p data-note="103">Добавлено умение — Ethereal Knives.</p>
+</li>
+<li><p data-note="104">Добавлено умение — Fillet.</p>
+</li>
+<li><p data-note="105">Добавлено умение — Fire Trap.</p>
+</li>
+<li><p data-note="106">Добавлено умение — Freezing Trap.</p>
+</li>
+<li><p data-note="107">Добавлено умение — Gladiator's Prowess.</p>
+</li>
+<li><p data-note="108">Добавлено умение — Grim Bargain.</p>
+</li>
+<li><p data-note="109">Добавлено умение — Haemorrhage.</p>
+</li>
+<li><p data-note="110">Добавлено умение — Intimidate.</p>
+</li>
+<li><p data-note="111">Добавлено умение — Lacerate.</p>
+</li>
+<li><p data-note="112">Добавлено умение — Molten Forge.</p>
+</li>
+<li><p data-note="113">Добавлено умение — Null Trap.</p>
+</li>
+<li><p data-note="114">Добавлено умение — Perforate.</p>
+</li>
+<li><p data-note="115">Добавлено умение — Pestilent Volley.</p>
+</li>
+<li><p data-note="116">Добавлено умение — Poison Trap.</p>
+</li>
+<li><p data-note="117">Добавлено умение — Rain of Steel.</p>
+</li>
+<li><p data-note="118">Добавлено умение — Rending Dash.</p>
+</li>
+<li><p data-note="119">Добавлено умение — Sandstorm Slash.</p>
+</li>
+<li><p data-note="120">Добавлено умение — Sand Surge.</p>
+</li>
+<li><p data-note="121">Добавлено умение — Scrap Collector.</p>
+</li>
+<li><p data-note="122">Добавлено умение — Seething Metal.</p>
+</li>
+<li><p data-note="123">Добавлено умение — <a class="ent" href="https://poe2db.tw/us/Shadow" target="_blank" rel="noopener">Shadow</a> Assault.</p>
+</li>
+<li><p data-note="124">Добавлено умение — <a class="ent" href="https://poe2db.tw/us/Shadow" target="_blank" rel="noopener">Shadow</a> <a class="ent" href="https://poe2db.tw/us/Extraction" target="_blank" rel="noopener">Extraction</a>.</p>
+</li>
+<li><p data-note="125">Добавлено умение — Shock and Awe.</p>
+</li>
+<li><p data-note="126">Добавлено умение — <a class="ent" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener">Shroud</a>.</p>
+</li>
+<li><p data-note="127">Добавлено умение — Thousand Cuts.</p>
+</li>
+<li><p data-note="128">Добавлено умение — Soul <a class="ent" href="https://poe2db.tw/us/Extraction" target="_blank" rel="noopener">Extraction</a>.</p>
+</li>
+<li><p data-note="129">Добавлено умение — Viper Strike.</p>
+</li>
+<li><p data-note="130">Добавлено умение — Whirling Blades.</p>
+</li>
+<li><p data-note="131">Добавлено умение — Whispers of the Damned.</p>
+</li>
+<li><p data-note="132">Добавлено умение — Worldcutter.</p>
+</li>
+<li><p data-note="133">Добавлен наследственный камень поддержки — Blacktongue's Lesson.</p>
+</li>
+<li><p data-note="134">Добавлен наследственный камень поддержки — Wolfbane.</p>
+</li>
+<li><p data-note="135">Добавлен наследственный камень поддержки — Siri's Lure.</p>
+</li>
+<li><p data-note="136">Добавлен наследственный камень поддержки — Innocence's Ambition.</p>
+</li>
+<li><p data-note="137">Добавлен наследственный камень поддержки — Lanra's Hurricane.</p>
+</li>
+<li><p data-note="138">Добавлен наследственный камень поддержки — Meginord's Hubris.</p>
+</li>
+<li><p data-note="139">Добавлен наследственный камень поддержки — Ngamahu's Flame.</p>
+</li>
+<li><p data-note="140">Добавлен наследственный камень поддержки — Sevira's Devotion.</p>
+</li>
+<li><p data-note="141">Добавлен наследственный камень поддержки — Sevira's Malice.</p>
+</li>
+<li><p data-note="142">Добавлен наследственный камень поддержки — Shiras' Thirst.</p>
+</li>
+<li><p data-note="143">Добавлен наследственный камень поддержки — Sorei's Wrath.</p>
+</li>
+<li><p data-note="144">Добавлен наследственный камень поддержки — Verdant Lure.</p>
+</li>
+<li><p data-note="145">Добавлен камень поддержки — Abundant Remnants I.</p>
+</li>
+<li><p data-note="146">Добавлен камень поддержки — Abundant Remnants II.</p>
+</li>
+<li><p data-note="147">Добавлен камень поддержки — Amplification.</p>
+</li>
+<li><p data-note="148">Добавлен камень поддержки — Ancestral Advantage.</p>
+</li>
+<li><p data-note="149">Добавлен камень поддержки — Ancestral Inferno.</p>
+</li>
+<li><p data-note="150">Добавлен камень поддержки — Armour Implosion.</p>
+</li>
+<li><p data-note="151">Добавлен камень поддержки — Atmospheric Mana.</p>
+</li>
+<li><p data-note="152">Добавлен камень поддержки — Blade Burst.</p>
+</li>
+<li><p data-note="153">Добавлен камень поддержки — Blood Harvest.</p>
+</li>
+<li><p data-note="154">Добавлен камень поддержки — Bloodvigour.</p>
+</li>
+<li><p data-note="155">Добавлен камень поддержки — Breaking Pin.</p>
+</li>
+<li><p data-note="156">Добавлен камень поддержки — Cleaving Stance.</p>
+</li>
+<li><p data-note="157">Добавлен камень поддержки — Cold <a class="ent" href="https://poe2db.tw/us/Inhibitor" target="_blank" rel="noopener">Inhibitor</a>.</p>
+</li>
+<li><p data-note="158">Добавлен камень поддержки — Combust.</p>
+</li>
+<li><p data-note="159">Добавлен камень поддержки — Concealment.</p>
+</li>
+<li><p data-note="160">Добавлен камень поддержки — Corrode.</p>
+</li>
+<li><p data-note="161">Добавлен камень поддержки — Defensive Stance.</p>
+</li>
+<li><p data-note="162">Добавлен камень поддержки — Dismember I.</p>
+</li>
+<li><p data-note="163">Добавлен камень поддержки — Dismember II.</p>
+</li>
+<li><p data-note="164">Добавлен камень поддержки — <a class="ent" href="https://poe2db.tw/us/Durability" target="_blank" rel="noopener">Durability</a> II.</p>
+</li>
+<li><p data-note="165">Добавлен камень поддержки — Elemental Penetration.</p>
+</li>
+<li><p data-note="166">Добавлен камень поддержки — Eroding Sands.</p>
+</li>
+<li><p data-note="167">Добавлен камень поддержки — Enhanced Totems.</p>
+</li>
+<li><p data-note="168">Добавлен камень поддержки — Excise.</p>
+</li>
+<li><p data-note="169">Добавлен камень поддержки — Explosive Retreat.</p>
+</li>
+<li><p data-note="170">Добавлен камень поддержки — Fire <a class="ent" href="https://poe2db.tw/us/Inhibitor" target="_blank" rel="noopener">Inhibitor</a>.</p>
+</li>
+<li><p data-note="171">Добавлен камень поддержки — Font of Rage.</p>
+</li>
+<li><p data-note="172">Добавлен камень поддержки — From the Frozen Edge.</p>
+</li>
+<li><p data-note="173">Добавлен камень поддержки — Galvanising Blades I.</p>
+</li>
+<li><p data-note="174">Добавлен камень поддержки — Galvanising Blades II.</p>
+</li>
+<li><p data-note="175">Добавлен камень поддержки — Glorious Slaughter.</p>
+</li>
+<li><p data-note="176">Добавлен камень поддержки — Gouge.</p>
+</li>
+<li><p data-note="177">Добавлен камень поддержки — Lightning Rod.</p>
+</li>
+<li><p data-note="178">Добавлен камень поддержки — Swelling Storm.</p>
+</li>
+<li><p data-note="179">Добавлен камень поддержки — <a class="ent" href="https://poe2db.tw/us/Impending_Doom" target="_blank" rel="noopener">Impending Doom</a>.</p>
+</li>
+<li><p data-note="180">Добавлен камень поддержки — Impaling Blade I.</p>
+</li>
+<li><p data-note="181">Добавлен камень поддержки — Impaling Blade II.</p>
+</li>
+<li><p data-note="182">Добавлен камень поддержки — Impaling Blade III.</p>
+</li>
+<li><p data-note="183">Добавлен камень поддержки — Infernal Empowerment.</p>
+</li>
+<li><p data-note="184">Добавлен камень поддержки — <a class="ent" href="https://poe2db.tw/us/Infusion" target="_blank" rel="noopener">Infusion</a> <a class="ent" href="https://poe2db.tw/us/Inhibitor" target="_blank" rel="noopener">Inhibitor</a>.</p>
+</li>
+<li><p data-note="185">Добавлен камень поддержки — Lightning <a class="ent" href="https://poe2db.tw/us/Inhibitor" target="_blank" rel="noopener">Inhibitor</a>.</p>
+</li>
+<li><p data-note="186">Добавлен камень поддержки — Lunar Barrage.</p>
+</li>
+<li><p data-note="187">Добавлен камень поддержки — Multitrap.</p>
+</li>
+<li><p data-note="188">Добавлен камень поддержки — Open Wounds.</p>
+</li>
+<li><p data-note="189">Добавлен камень поддержки — Open Wounds II.</p>
+</li>
+<li><p data-note="190">Добавлен камень поддержки — Overloaded Channelling.</p>
+</li>
+<li><p data-note="191">Добавлен камень поддержки — Paramount Fury.</p>
+</li>
+<li><p data-note="192">Добавлен камень поддержки — Pin.</p>
+</li>
+<li><p data-note="193">Добавлен камень поддержки — Preset Fuse.</p>
+</li>
+<li><p data-note="194">Добавлен камень поддержки — Prolonged Electrocution.</p>
+</li>
+<li><p data-note="195">Добавлен камень поддержки — Puppet Master I.</p>
+</li>
+<li><p data-note="196">Добавлен камень поддержки — Puppet Master II.</p>
+</li>
+<li><p data-note="197">Добавлен камень поддержки — Quench.</p>
+</li>
+<li><p data-note="198">Добавлен камень поддержки — Rescue.</p>
+</li>
+<li><p data-note="199">Добавлен камень поддержки — Resilient <a class="ent" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener">Shroud</a> I.</p>
+</li>
+<li><p data-note="200">Добавлен камень поддержки — Resilient <a class="ent" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener">Shroud</a> II.</p>
+</li>
+<li><p data-note="201">Добавлен камень поддержки — Sandstorm.</p>
+</li>
+<li><p data-note="202">Добавлен камень поддержки — Searing Flame III.</p>
+</li>
+<li><p data-note="203">Добавлен камень поддержки — Sharpened Blade.</p>
+</li>
+<li><p data-note="204">Добавлен камень поддержки — Shattering <a class="ent" href="https://poe2db.tw/us/Parry" target="_blank" rel="noopener">Parry</a>.</p>
+</li>
+<li><p data-note="205">Добавлен камень поддержки — Easy Target.</p>
+</li>
+<li><p data-note="206">Добавлен камень поддержки — Spectral Fusillade.</p>
+</li>
+<li><p data-note="207">Добавлен камень поддержки — Spectral Twinshot.</p>
+</li>
+<li><p data-note="208">Добавлен камень поддержки — Splintering Ice.</p>
+</li>
+<li><p data-note="209">Добавлен камень поддержки — Staggering Ground.</p>
+</li>
+<li><p data-note="210">Добавлен камень поддержки — Vampirism.</p>
+</li>
+<li><p data-note="211">Добавлен камень поддержки — Volatile <a class="ent" href="https://poe2db.tw/us/Shroud" target="_blank" rel="noopener">Shroud</a>.</p>
+</li>
+<li><p data-note="212">Добавлен камень поддержки — Wind Blades.</p>
+</li>
+<li><p data-note="213">С выходом полной версии в мире Early Access закроется создание персонажей. Все созданные там персонажи и полученные предметы останутся доступны. Начать новую игру можно в лиге <a class="ent" href="https://poe2db.tw/us/Conquerors_of_Wraeclast_league" target="_blank" rel="noopener">Conquerors of Wraeclast</a> или в Standard.</p>
+</li>
+<li><p data-note="214">Добавлен экран сводки о смерти (Death Recap).</p>
+</li>
+<li><p data-note="215">Теперь переключаться между интерфейсом для мыши и клавиатуры и интерфейсом для геймпада можно прямо в игре.</p>
+</li>
+<li><p data-note="216">В локальной игре вдвоём каждый игрок теперь может использовать свою учётную запись Path of Exile.</p>
+</li>
+<li><p data-note="217">Версия Path of Exile 2 для macOS доступна как в отдельном клиенте, так и в Steam.</p>
+</li>
+<li><p data-note="218">В Path of Exile 2 добавлена поддержка турецкого языка.</p>
+</li>
+<li><p data-note="219">Добавлена поддержка Advanced Shader Delivery (ASD) в DirectX 12.</p>
+</li>
+<li><p data-note="220">Улучшены звук, графика, визуальные эффекты и оформление окружения.</p>
+</li>
+</ul>
+<h2 id="s3" data-note="221">Лига Conquerors of Wraeclast</h2>
+<ul>
+<li><p data-note="222">В лиге испытаний <a class="ent" href="https://poe2db.tw/us/Conquerors_of_Wraeclast_league" target="_blank" rel="noopener">Conquerors of Wraeclast</a> присоединяйтесь к Varek и его наёмникам, чтобы завоевать Wraeclast.</p>
+</li>
+<li><p data-note="223">В новой сюжетной линии эндгейма вам предстоит помешать пробуждению древнего Blood Lord. Освобождайте союзников, разыскивайте вражеские укрепления и расставляйте свои отряды на поле боя.</p>
+</li>
+<li><p data-note="224">Нанимайте опытных бойцов и пополняйте ряды своей армии. У каждого типа войск свои сильные и слабые стороны. После начала боя можно пробиться в тыл врага и уничтожить самых опасных противников, чтобы помочь своим отрядам победить.</p>
+</li>
+<li><p data-note="225">В областях кампании спрятаны небольшие запасы припасов. Убейте охраняющих их монстров и отнесите припасы Varek, чтобы спланировать следующий ход.</p>
+</li>
+<li><p data-note="226">По ходу кампании откроется более 70 новых мест, где можно нанять бойцов и принять особые задания.</p>
+</li>
+<li><p data-note="227">В эндгейме вместе с Varek вы сможете создать опорные пункты для своей армии. На выбор доступны три фракции, у каждой свой стиль крепостей и особые отряды для найма.</p>
+</li>
+<li><p data-note="228">Захватывайте замки и обыскивайте их сокровищницы. Кроме золота и полезных предметов, там часто встречается новый материал для перековки снаряжения. Перековка заменяет нежелательные свойства случайными расколотыми свойствами (Fractured). Эти свойства закрепляются на предмете и сохраняются при дальнейших изменениях.</p>
+</li>
+<li><p data-note="229">В <a class="ent" href="https://poe2db.tw/us/Conquerors_of_Wraeclast_league" target="_blank" rel="noopener">Conquerors of Wraeclast</a> появится новая система эндгейма, которая работает в реальном времени. Прохождение Атласа можно поручить своим командирам.</p>
+</li>
+<li><p data-note="230">Выделите командиру войска и путевые камни. Командир отправит армию зачищать карты и доставит добычу.</p>
+</li>
+<li><p data-note="231">Игрокам, завершившим сюжетную линию эндгейма, станет доступно общее для всего сервера событие.</p>
+</li>
+<li><p data-note="232">Объединяйтесь с игроками своей фракции, чтобы завоевать Wraeclast. За время лиги можно атаковать более 100 замков. Захват замков других фракций даёт бонусы, в том числе повышенную редкость находимых предметов и доступ к особым картам со свойствами, улучшающими награды. Исследование Атласа можно начать с любого замка, который удерживает ваша фракция.</p>
+</li>
+<li><p data-note="233">В <a class="ent" href="https://poe2db.tw/us/Conquerors_of_Wraeclast_league" target="_blank" rel="noopener">Conquerors of Wraeclast</a> появятся первые испытания Path of Exile 2. За выполнение 2, 4, 6 и 8 испытаний вы получите по части комплекта Oathsworn Guard Armour Set†. Эти награды доступны только в этой лиге.</p>
+</li>
+<li><p data-note="234">Начиная с первого испытания, каждое выполненное испытание даёт часть украшения <a class="ent" href="https://poe2db.tw/us/Conquerors_of_Wraeclast_league" target="_blank" rel="noopener">Conquerors of Wraeclast</a> Totem. Тотем можно поставить в убежище. Он навсегда сохранит число испытаний, выполненных вами в этой лиге.</p>
+</li>
+<li><p data-note="235">В версии 1.0.0 лига <a class="ent" href="https://poe2db.tw/us/Conquerors_of_Wraeclast_league" target="_blank" rel="noopener">Conquerors of Wraeclast</a> будет доступна в режимах Standard, Hardcore и Solo Self-Found. У них общие основные механики и предметы. На их основе можно создавать частные лиги.</p>
+</li>
+<li><p data-note="236"><a class="ent" href="https://poe2db.tw/us/Conquerors_of_Wraeclast_league" target="_blank" rel="noopener">Conquerors of Wraeclast</a> Hardcore связана с соответствующей версией лиги Standard. После смерти персонажа в Hardcore его можно перенести в <a class="ent" href="https://poe2db.tw/us/Conquerors_of_Wraeclast_league" target="_blank" rel="noopener">Conquerors of Wraeclast</a> Standard и продолжить игру.</p>
+</li>
+</ul>
+<h2 id="s4" data-note="237">Изменения эндгейма</h2>
+<ul>
+<li><p data-note="238">За победу над главным боссом механики лиги теперь дают 3 очка для её дерева пассивных умений Атласа (было 6). Для Expedition действует прежнее правило.</p>
+</li>
+<li><p data-note="239">Снижена вероятность случайной встречи с механиками лиг, чтобы переход от кампании к эндгейму был плавнее. При использовании путевых камней вместе со скрижалями это снижение больше не действует.</p>
+</li>
+<li><p data-note="240">Свойства скрижалей, увеличивающие количество путевых камней в области, больше не влияют на выпадение следующих фрагментов боссов. Свойства самого путевого камня, повышающие шанс выпадения путевых камней, по-прежнему могут повысить шанс выпадения этих фрагментов — <a class="ent" href="https://poe2db.tw/us/Ancient_Crisis_Fragment" target="_blank" rel="noopener">Ancient Crisis Fragment</a>, <a class="ent" href="https://poe2db.tw/us/Faded_Crisis_Fragment" target="_blank" rel="noopener">Faded Crisis Fragment</a>, <a class="ent" href="https://poe2db.tw/us/Weathered_Crisis_Fragment" target="_blank" rel="noopener">Weathered Crisis Fragment</a>, <a class="ent" href="https://poe2db.tw/us/Origin_Cradle" target="_blank" rel="noopener">Origin Cradle</a> и <a class="ent" href="https://poe2db.tw/us/Origin_Spark" target="_blank" rel="noopener">Origin Spark</a>.</p>
+</li>
+<li><p data-note="241">Следующие карты теперь можно провалить. Если вы погибнете, повторной попытки не будет — The Jade Isles, Sacred Reservoir, Derelict Mansion, Sealed Vault, The Patriarch Halls и The Matriarch Halls.</p>
+</li>
+<li><p data-note="242">Древние свойства больше не появляются в городских биомах.</p>
+</li>
+<li><p data-note="243">Вариант Атласа Damming the River у Doryani теперь также даёт 15% увеличение редкости предметов, выпадающих из монстров под влиянием духов.</p>
+</li>
+<li><p data-note="244">Вариант Атласа Aged Corruption у Doryani теперь также даёт 13% шанс осквернить эссенцию ещё раз при её осквернении. В описаниях источников осквернения эссенций уточнили, что оскверняется сама эссенция. Так проще отличить этот эффект от бонуса к осквернённым монстрам.</p>
+</li>
+<li><p data-note="245">Описание варианта Атласа Head of the Serpent у Doryani теперь гласит «Игроки не могут возрождаться в боях с главными боссами». Раньше в тексте говорилось, что главный босс может возродиться один раз. Изменилось только описание.</p>
+</li>
+<li><p data-note="246">Уточнены описания пассивных умений Атласа, высвобождающих духов. Каждое улучшение теперь даёт соответствующий бонус. При успешном высвобождении появляется дух этого типа. Духи, вселившиеся в одного монстра, по-прежнему делят общий шанс высвобождения.</p>
+</li>
+<li><p data-note="247">Вариант Sacred Sap, при котором в монстра с уже вселившимся священным духом вселяется ещё один случайный дух, теперь также даёт таким монстрам 20% уменьшение шанса высвободить духов при смерти.</p>
+</li>
+</ul>
+<h2 id="s5" data-note="248">Изменения механик лиг</h2>
+<ul>
+<li><p data-note="249">Бонус к редкости предметов от свойств рун теперь составляет 1/3 от прежнего значения у обычных монстров и 1/2 у волшебных.</p>
+</li>
+<li><p data-note="250">В The Grand Mirror и на картах с постоянным Delirium теперь выпадает меньше Delirium Tablet. Раньше в этих областях было слишком легко пополнять запас таких скрижалей, не расходуя их.</p>
+</li>
+<li><p data-note="251">В Amanamu's Void знамения выпадают с некоторой вероятностью. Раньше шанс составлял 100%.</p>
+</li>
+</ul>
+<h2 id="s6" data-note="252">Общие изменения и улучшения</h2>
+<ul>
+<li><p data-note="253">Освободив Hooded One из Tree of Souls, теперь можно позвать Una прямо в Grim Tangle. Возвращаться в <a class="ent" href="https://poe2db.tw/us/Clearfell" target="_blank" rel="noopener">Clearfell</a> больше не требуется.</p>
+</li>
+<li><p data-note="254">При открытии меню огранки камней умений по умолчанию выбирается тип боевого оружия, которое сейчас у вас в руках. Для другого оружия и игры без оружия действует прежнее правило.</p>
+</li>
+<li><p data-note="255">Когда открыта вкладка умения, при создании камня поддержки более высокого уровня игра попытается улучшить соответствующий камень прямо в гнезде.</p>
+</li>
+<li><p data-note="256">Подсказку при наведении на камень поддержки переработали, чтобы было проще понять, какие умения он может усилить. Если камень дарует несколько умений, подсказка точнее указывает, какие из них можно усилить.</p>
+</li>
+<li><p data-note="257">Если не удаётся загрузиться в своё убежище, удерживайте Shift при выборе персонажа, чтобы войти сразу в город.</p>
+</li>
+<li><p data-note="258">Reforging Bench переименован в Master Smith's Bench.</p>
+</li>
+<li><p data-note="259">Обновлены режимы масштабирования изображения.</p>
+</li>
+<li><p data-note="260">AMD FSR обновлён до 4.1. На видеокартах других производителей используется версия 3.1.6.</p>
+</li>
+<li><p data-note="261">NVIDIA DLSS обновлён до 4.5.</p>
+</li>
+<li><p data-note="262">Intel XeSS обновлён до 3.0.</p>
+</li>
+<li><p data-note="263">Добавлена поддержка Intel XeLL в качестве альтернативы NVIDIA Reflex.</p>
+</li>
+<li><p data-note="264">Обновлены иллюстрации на экранах загрузки нескольких областей.</p>
+</li>
+<li><p data-note="265">Обновлены визуальные эффекты свойства редких монстров Mana Siphoner.</p>
+</li>
+<li><p data-note="266">Улучшен звук, который воспроизводится при полном истощении энергетического щита.</p>
+</li>
+<li><p data-note="267">Из описаний убрали формулировку Close Range. Теперь в них указано само расстояние — 2 метра. Механика осталась прежней.</p>
+</li>
+</ul>
+<h2 id="s7" data-note="268">Изменения механик персонажа</h2>
+<ul>
+<li><p data-note="269">Переработан эффект осквернённой крови. Теперь, когда цель теряет здоровье от урона, с неё снимается столько же осквернённой крови, и она дополнительно теряет здоровье в размере снятого эффекта. Если осквернённой крови хватает, потеря здоровья удваивается. По умолчанию у игроков и монстров может накопиться осквернённая кровь в объёме до половины их максимума здоровья. Восстановление здоровья сверх максимума снимает осквернённую кровь без потери здоровья. Удар, который накладывает этот эффект, не может одновременно его снять.</p>
+</li>
+<li><p data-note="270">Базовая длительность отравления теперь 3 секунды (было 2).</p>
+</li>
+<li><p data-note="271">Дерево пассивных умений, свойства осквернения базовых типов предметов и самоцветы больше не дают шанс отравить.</p>
+</li>
+<li><p data-note="272">Максимальное число ячеек для оберегов увеличено с 3 до 6.</p>
+</li>
+<li><p data-note="273">Каждый заряд Critical Weakness теперь даёт +1% к шансу критического удара по цели. Раньше этот бонус прибавлялся к базовому шансу. Теперь процентные модификаторы шанса критического удара для конкретного удара больше не влияют на этот бонус. По умолчанию эффект длится 8 секунд (было 4) и суммируется до 10 раз (было 20).</p>
+</li>
+<li><p data-note="274">Базовая длительность разрушения брони и состояния полностью разрушенной брони у врагов увеличена с 12 до 15 секунд.</p>
+</li>
+<li><p data-note="275">Цель с полностью разрушенной бронёй получает увеличенный на 25% физический урон (было 20%).</p>
+</li>
+<li><p data-note="276">Под действием Sundered Armour цель получает на 25% больше физического урона (было 20%).</p>
+</li>
+<li><p data-note="277">Теперь наложить прокол (<a class="ent" href="https://poe2db.tw/us/Impale" target="_blank" rel="noopener">Impale</a>) проще. В дерево пассивных умений добавлены новые способы усилить этот эффект. Стандартный предел зарядов прокола снижен с 60 до 20.</p>
+</li>
+<li><p data-note="278">Извлечение прокола из отравленной цели теперь вызывает взрыв. Он наносит этой цели и всем другим целям в радиусе 1,5 метра вторичный физический урон в размере урона, сохранённого проколом. Модификаторы урона на него не действуют.</p>
+</li>
+<li><p data-note="279">Удары, способные наложить прокол, больше не могут его извлечь. Уникальные рукавицы Dreadfist лишились свойства «Критические удары не могут извлечь проколы», поскольку теперь тот же результат даёт их свойство «Критические удары накладывают прокол».</p>
+</li>
+<li><p data-note="280">Теперь заморозку и пригвождение можно поглощать несколько раз, пока враг остаётся обездвиженным. По умолчанию эффект можно поглотить один раз у обычных и волшебных врагов, два раза у редких и три раза у уникальных. Враг получает иммунитет к соответствующему эффекту только после того, как исчерпан лимит поглощений и эффект полностью снят. Этот лимит можно повысить другими способами.</p>
+</li>
+<li><p data-note="281">За каждый заряд эффекта Withered цель теперь получает увеличенный на 5% постепенный урон (раньше получала увеличенный на 5% урон хаосом). Максимум — 10 зарядов.</p>
+</li>
+<li><p data-note="282">Базовая длительность вздыбленной земли (Jagged Ground) теперь 4 секунды. Описания активных умений обновлены. У камней поддержки и других источников, использующих базовые 4 секунды, теперь указаны только условия создания вздыбленной земли.</p>
+</li>
+<li><p data-note="283">Вздыбленная земля теперь по умолчанию снижает скорость передвижения находящихся в её области врагов на 40%.</p>
+</li>
+<li><p data-note="284">Под действием Archon of Undeath приспешники-нежить наносят на 25% больше урона. Раньше бонус действовал на всех приспешников. Эффект также даёт 100% повышение скорости перезарядки командных умений приспешников-нежити. Раньше скорость перезарядки командных умений была на 200% больше. Максимальное количество приспешников, которых можно призвать умениями временного призыва, по-прежнему на 100% больше.</p>
+</li>
+<li><p data-note="285">Комбо теперь всегда начинает спадать через 6 секунд. Раньше задержка задавалась отдельно для каждого камня умения и камня поддержки.</p>
+</li>
+<li><p data-note="286">При использовании двух оружий атаки, которые бьют обоими одновременно, теперь всегда используют их среднюю скорость атаки. Раньше это зависело от умения. Умения, которые при каждом применении чередуют оружие, по-прежнему используют скорость того оружия, которым выполняется конкретная атака.</p>
+</li>
+<li><p data-note="287">При использовании двух оружий атака, сработавшая от попадания одним из них, теперь всегда использует урон этого оружия. Остальные срабатывающие атаки теперь всегда чередуют оба оружия.</p>
+</li>
+<li><p data-note="288">Переработано перемещение, встроенное в анимации умений, например шаг вперёд при ударе или подскок перед мощным ударом.</p>
+</li>
+<li><p data-note="289">Если персонаж смещается в начале умения примерно в том же направлении, в котором двигался до его применения, модификаторы скорости передвижения теперь увеличивают расстояние этого смещения. Благодаря этому персонаж сохраняет разгон при применении таких умений на ходу. Скорость передвижения сильнее всего влияет на расстояние в начале умения. Затем влияние постепенно ослабевает, и точная величина зависит от умения.</p>
+</li>
+<li><p data-note="290">Чем выше скорость применения умения, тем меньше расстояние встроенного перемещения. Это сокращает число ситуаций, в которых быстрое повторение атак со значительным смещением позволяло двигаться быстрее бега. Многие атаки ближнего боя уже работали по этому правилу.</p>
+</li>
+<li><p data-note="291">При таком перемещении персонаж теперь может огибать некоторые препятствия. Он будет реже застревать на мелких неровностях и других врагах.</p>
+</li>
+<li><p data-note="292">Рывки, телепортация, длинные прыжки и другие умения, для которых перемещение является основной частью механики, работают по прежним правилам. Большинство таких умений уже обходило препятствия.</p>
+</li>
+<li><p data-note="293">В редких случаях, когда учитывается показатель Power персонажа, его значение теперь равно 1 (было 5).</p>
+</li>
+<li><p data-note="294">У спутников появился отдельный таймер. Они возрождаются через 15 секунд. Остальные приспешники по-прежнему возрождаются через 7,5 секунды.</p>
+</li>
+</ul>
+<h2 id="s8" data-note="295">Изменения Восхождений</h2>
+<h3 data-note="296"><a class="ent" href="https://poe2db.tw/us/Oracle" target="_blank" rel="noopener">Oracle</a></h3>
+<ul>
+<li><p data-note="297">Пассивное умение Восхождения <a class="ent" href="https://poe2db.tw/us/Harmony_Within" target="_blank" rel="noopener">Harmony Within</a> теперь также повышает на 50% эффективность расхода ресурсов умений, используемых тотемами.</p>
+</li>
+<li><p data-note="298">За каждый раз, когда вам не удалось нанести критический удар, неизбежные критические удары от <a class="ent" href="https://poe2db.tw/us/Forced_Outcome" target="_blank" rel="noopener">Forced Outcome</a> теперь имеют на 50% меньше бонуса к критическому урону (было 30%).</p>
+</li>
+<li><p data-note="299">Ключевое умение Primal Sting, которое открывает <a class="ent" href="https://poe2db.tw/us/The_Unseen_Path" target="_blank" rel="noopener">The Unseen Path</a>, теперь даёт 50% шанс отравить ещё не отравленную цель (было 30%). Величина отравления, наложенного на такую цель, теперь увеличена на 30% (было 80%).</p>
+</li>
+</ul>
+<h3 data-note="300"><a class="ent" href="https://poe2db.tw/us/Tactician" target="_blank" rel="noopener">Tactician</a></h3>
+<ul>
+<li data-note="301">Пассивное умение Восхождения <a class="ent" href="https://poe2db.tw/us/Whoever_Pays_Best" target="_blank" rel="noopener">Whoever Pays Best</a> теперь позволяет умениям накопить до двух своих обычных максимумов славы. Прежний эффект этого умения, снимавший ограничение на число устанавливаемых знамён, теперь действует по умолчанию.</li>
+</ul>
+<h3 data-note="302"><a class="ent" href="https://poe2db.tw/us/Witchhunter" target="_blank" rel="noopener">Witchhunter</a></h3>
+<ul>
+<li data-note="303">Барьер <a class="ent" href="https://poe2db.tw/us/Sorcery_Ward" target="_blank" rel="noopener">Sorcery Ward</a>, который даёт пассивное умение Восхождения <a class="ent" href="https://poe2db.tw/us/Obsessive_Rituals" target="_blank" rel="noopener">Obsessive Rituals</a>, теперь выдерживает урон от стихий в размере 30% от суммы вашей брони и рейтинга уклонения. Верхний предел снижен с 32 000 до 5 000.</li>
+</ul>
+<h3 data-note="304"><a class="ent" href="https://poe2db.tw/us/Blood_Mage" target="_blank" rel="noopener">Blood Mage</a></h3>
+<ul>
+<li><p data-note="305">Добавлено пассивное умение Восхождения Dominion of Blood. Оно дарует Dominate, которое после короткой задержки проклинает все цели в области. Убитые проклятые монстры ненадолго призываются под вашим контролем.</p>
+</li>
+<li><p data-note="306">Переработано пассивное умение Восхождения <a class="ent" href="https://poe2db.tw/us/Blood_Barbs" target="_blank" rel="noopener">Blood Barbs</a>. Теперь оно дарует <a class="ent" href="https://poe2db.tw/us/Exsanguinate" target="_blank" rel="noopener">Exsanguinate</a>, которое выпускает веером перед вами кровавые жгуты, перескакивающие между целями. Задетые враги получают физический урон и эффект осквернённой крови.</p>
+</li>
+<li><p data-note="307">Переработано пассивное умение Восхождения Sanguine Tides. Теперь для него нужно сначала выбрать <a class="ent" href="https://poe2db.tw/us/Vitality_Siphon" target="_blank" rel="noopener">Vitality Siphon</a>. Оно дарует Blood Reservoir, которое, пока активно, накапливает кровь пропорционально части здоровья, восстановленного похищением. При активации накопленная кровь вырывается наружу и в течение короткого времени наносит урон ближайшим врагам.</p>
+</li>
+<li><p data-note="308">Удалено пассивное умение Восхождения Gore Spike.</p>
+</li>
+</ul>
+<h3 data-note="309"><a class="ent" href="https://poe2db.tw/us/Infernalist" target="_blank" rel="noopener">Infernalist</a></h3>
+<ul>
+<li><p data-note="310">Переработано пассивное умение Восхождения Pyromantic Pact. Теперь оно дарует одноимённое умение и 5% урона в виде дополнительного урона от огня. Под действием умения чары без поддержания дополнительно расходуют ману в зависимости от её максимума и наносят дополнительный урон от огня в зависимости от текущего запаса маны. При высоком запасе маны оба эффекта удваиваются.</p>
+</li>
+<li><p data-note="311">Infernal Hounds, призванные пассивным умением Восхождения <a class="ent" href="https://poe2db.tw/us/Loyal_Hellhound" target="_blank" rel="noopener">Loyal Hellhound</a>, больше не считаются спутниками. Теперь у них есть командное умение, по которому они бросаются к цели и взрываются, нанося урон от огня.</p>
+</li>
+<li><p data-note="312">Добавлено пассивное умение Восхождения Loyal Pack. Оно позволяет призвать ещё двух Infernal Hounds. Чтобы его выбрать, сначала нужно взять <a class="ent" href="https://poe2db.tw/us/Loyal_Hellhound" target="_blank" rel="noopener">Loyal Hellhound</a>.</p>
+</li>
+<li><p data-note="313">Добавлено пассивное умение Восхождения Vassal of K'Tash, которое дарует <a class="ent" href="https://poe2db.tw/us/Demon_Magus" target="_blank" rel="noopener">Demon Magus</a>. Это умение призывает возрождающегося демона-мага, который использует чары из вставленных в умение камней.</p>
+</li>
+<li><p data-note="314">Добавлено пассивное умение Восхождения Infernal Covenant с несколькими вариантами на выбор. Умения договоров расходуют часть ресурса в процентах и накладывают положительный эффект на вас и союзников в области. Доступны следующие варианты.</p>
+</li>
+<li><p data-note="315">Дарует <a class="ent" href="https://poe2db.tw/us/Covenant_of_Beidat" target="_blank" rel="noopener">Covenant of Beidat</a>. Пока договор активен, он непрерывно расходует вашу ману. При сотворении в жертву приносятся все ваши приспешники-нежить, а вы получаете Tribute of Beidat. В области действия договора вы и союзники наносите больше урона чарами и восстанавливаете ману при убийстве.</p>
+</li>
+<li><p data-note="316">Дарует <a class="ent" href="https://poe2db.tw/us/Covenant_of_Ghorr" target="_blank" rel="noopener">Covenant of Ghorr</a>. Пока договор активен, он непрерывно расходует ваше здоровье и раз в несколько секунд создаёт рой Withering Bloatflies. В области действия договора вы и союзники наносите больше постепенного урона и восстанавливаете здоровье при убийстве.</p>
+</li>
+<li><p data-note="317">Дарует <a class="ent" href="https://poe2db.tw/us/Covenant_of_KTash" target="_blank" rel="noopener">Covenant of K'Tash</a>. Пока договор активен, он непрерывно расходует ваш энергетический щит и прерывает его перезарядку. В области действия договора вы и союзники получаете множитель, благодаря которому приспешники наносят больше урона, и восстанавливаете энергетический щит при убийстве. Когда любой союзник в области совершает убийство, все дружественные приспешники в области получают по одной душе.</p>
+</li>
+<li><p data-note="318">Каждое из пассивных умений Восхождения Beidat's Gaze, Beidat's Hand и Beidat's Will теперь удерживает 33% максимума здоровья (было 25%).</p>
+</li>
+<li><p data-note="319">Пассивное умение Восхождения Altered Flesh теперь позволяет получать 15% входящего физического урона в виде урона от огня. Раньше оно позволяло получать 20% входящего физического урона в виде урона хаосом.</p>
+</li>
+<li><p data-note="320">Удалены пассивные умения Восхождения Bringer of Flame, Grinning Immolation и Seething Body.</p>
+</li>
+</ul>
+<h3 data-note="321"><a class="ent" href="https://poe2db.tw/us/Acolyte_of_Chayula" target="_blank" rel="noopener">Acolyte of Chayula</a></h3>
+<ul>
+<li><p data-note="322">Добавлено пассивное умение Восхождения Order of the Keepers, которое дарует спутника Keeper of the Flame. Для атак он использует скипетр, вставленный в это умение.</p>
+</li>
+<li><p data-note="323">Добавлено пассивное умение Восхождения Shared Teachings, которое дарует Dreamer's Path. Оно позволяет переместиться на место Keeper of the Flame и взорвать своё тело, оставшееся на прежнем месте. Ваши удары в ближнем бою накладывают на спутника эффект Flameforged†, а его удары накладывают этот эффект на вас. Каждый заряд даёт атакам дополнительный урон хаосом.</p>
+</li>
+<li><p data-note="324">Чтобы выбрать пассивное умение Восхождения Unravelling, теперь нужно сначала взять Lucid Dreaming. У Unravelling теперь четыре варианта на выбор. Один сохраняет прежний эффект. Остальные три перечислены ниже.</p>
+</li>
+<li><p data-note="325">Ваш урон хаосом также учитывается при накоплении заморозки.</p>
+</li>
+<li><p data-note="326">Ваш урон хаосом также учитывается при расчёте величины воспламеняемости и поджога.</p>
+</li>
+<li><p data-note="327">Ваш урон хаосом также учитывается при расчёте шанса наложить шок.</p>
+</li>
+<li><p data-note="328">Пассивное умение Восхождения Chayula's Gift теперь также позволяет получать 20% входящего физического урона в виде урона хаосом.</p>
+</li>
+<li><p data-note="329">Удалено пассивное умение Восхождения Inner Turmoil.</p>
+</li>
+</ul>
+<h2 id="s9" data-note="330">Изменения дерева пассивных навыков</h2>
+<ul>
+<li><p data-note="331">В дереве пассивных навыков появилось, исчезло и изменилось множество навыков, поэтому все существующие персонажи получили один бесплатный сброс дерева.</p>
+</li>
+<li><p data-note="332">К юго-востоку от стартовых областей <a class="ent" href="https://poe2db.tw/us/Duelist" target="_blank" rel="noopener">Duelist</a> и Mercenary добавлен ключевой пассивный навык Emergency Aid†. Когда ваш спутник оказывается на низком уровне здоровья, он использует ваш флакон жизни.</p>
+</li>
+<li><p data-note="333">К северо-востоку от стартовых областей Witch и Sorceress добавлен ключевой пассивный навык Withering Collapse†. Накладываемое вами Увядание также увеличивает получаемый целью урон хаосом от ударов. Вы не можете наносить постепенный урон.</p>
+</li>
+<li><p data-note="334">К северо-западу от стартовых областей Witch и Sorceress добавлен ключевой пассивный навык Unyielding Will†. Модификаторы, прибавляющие к порогу оглушения или порогу состояний долю от максимума энергетического щита, теперь прибавляют ту же долю от максимума маны.</p>
+</li>
+<li><p data-note="335">К северо-востоку от стартовых областей <a class="ent" href="https://poe2db.tw/us/Shadow" target="_blank" rel="noopener">Shadow</a> и Monk добавлен ключевой пассивный навык Embrace the Night†. У вас нет духа. Базовый максимум Night Ward† равен 100 и увеличивается на 10 за уровень. Когда вы получаете урон, соответствующее количество Night Ward резервируется в первую очередь. Оставшийся урон приходится на здоровье или энергетический щит. Резервирование Night Ward длится 5 секунд.</p>
+</li>
+<li><p data-note="336">В областях <a class="ent" href="https://poe2db.tw/us/Duelist" target="_blank" rel="noopener">Duelist</a> и Mercenary добавлено 140 пассивных навыков тематики <a class="ent" href="https://poe2db.tw/us/Duelist" target="_blank" rel="noopener">Duelist</a>.</p>
+</li>
+<li><p data-note="337">В областях <a class="ent" href="https://poe2db.tw/us/Shadow" target="_blank" rel="noopener">Shadow</a> и Monk добавлено 166 пассивных навыков тематики <a class="ent" href="https://poe2db.tw/us/Shadow" target="_blank" rel="noopener">Shadow</a>.</p>
+</li>
+<li><p data-note="338">В областях Huntress и Ranger добавлен 31 пассивный навык тематики Huntress.</p>
+</li>
+<li><p data-note="339">В области Warrior добавлено 22 пассивных навыка, связанных с разломами.</p>
+</li>
+<li><p data-note="340">В дерево добавлено 20 пассивных навыков, взаимодействующих с умениями осколков.</p>
+</li>
+<li><p data-note="341">В областях Warrior и Druid добавлено 37 пассивных навыков для тотемов.</p>
+</li>
+<li><p data-note="342">В областях Witch и Sorceress добавлено 23 пассивных навыка для физических чар и пригвождения.</p>
+</li>
+<li><p data-note="343">В областях Witch и Sorceress добавлено 23 пассивных навыка для флаконов маны.</p>
+</li>
+<li><p data-note="344">В областях Huntress и Ranger добавлено 35 пассивных навыков для флаконов.</p>
+</li>
+<li><p data-note="345">В областях Witch и Sorceress добавлено 12 пассивных навыков, связанных с разложением.</p>
+</li>
+<li><p data-note="346">В области Druid добавлено 5 пассивных навыков на скорость возмещения полученного урона. Малые пассивные навыки на возмещение теперь дают 4% (ранее 3%).</p>
+</li>
+<li><p data-note="347">В области Mercenary добавлено 8 пассивных навыков для скорости поджога и урона от огня.</p>
+</li>
+<li><p data-note="348">Ключевой пассивный навык Unwavering Stance переработан. Вы невосприимчивы к лёгкому оглушению. Удар по вам во время спринта теперь заполняет шкалу тяжёлого оглушения на 35% (ранее сразу вызывал тяжёлое оглушение). Бонус от спринта уменьшен вдвое.</p>
+</li>
+<li><p data-note="349">Пассивные навыки, действовавшие во время эффекта флакона, теперь дают бонусы фиксированной длительности. Обычно флакон используют, чтобы как можно быстрее восполнить здоровье или ману и вернуться в бой. Раньше эффект флакона прекращался, как только ресурс восполнялся полностью, поэтому усиление флакона иногда сокращало действие бонусов. Теперь бонусы действуют всё отведённое время, даже если вы вложились в пассивные навыки на флаконы.</p>
+</li>
+<li><p data-note="350">Значения малых пассивных навыков на скорость восстановления маны от флаконов выросли примерно в 2,5 раза. Большинство теперь даёт 25% (ранее 10%).</p>
+</li>
+<li><p data-note="351">Значения пассивных навыков на количество здоровья, восстанавливаемого флаконами, выросли примерно вдвое. Большинство теперь даёт 20% (ранее 10%).</p>
+</li>
+<li><p data-note="352">Значения пассивных навыков на получение зарядов флаконов в секунду выросли примерно в 2,5 раза. Большинство теперь даёт 0,25 заряда в секунду (ранее 0,1).</p>
+</li>
+<li><p data-note="353">Шанс ослепить и шанс ошеломить в дереве заменены уроном и другими модификаторами ослепления, ошеломления и оглушения.</p>
+</li>
+<li><p data-note="354">Из дерева убран шанс пронзить.</p>
+</li>
+<li><p data-note="355">Из дерева убраны источники разрушения брони.</p>
+</li>
+<li><p data-note="356">Почти все эффекты, увеличивавшие шанс критического удара в дереве, убраны или заменены.</p>
+</li>
+<li><p data-note="357">Из дерева убраны способы увеличить максимум зарядов выносливости, ярости и энергии. Сохранены значимые пассивные навыки, ранее дававшие +2 к максимуму одного из видов зарядов. Теперь они дают +1 к максимуму соответствующих зарядов.</p>
+</li>
+<li><p data-note="358">Значимые пассивные навыки, ранее дававшие +1 к максимуму одного из видов зарядов, теперь дают повышенные значения своих остальных характеристик.</p>
+</li>
+<li><p data-note="359">Acceleration теперь даёт 6% увеличение скорости умений (ранее 10%).</p>
+</li>
+<li><p data-note="360">Arcane Alchemy теперь даёт флаконам маны 0,25 заряда в секунду (ранее 0,1).</p>
+</li>
+<li><p data-note="361">Arcane Mixtures теперь даёт 10% увеличение скорости сотворения чар, если вы использовали флакон маны за последние 8 секунд (ранее требовалось использовать флакон маны недавно).</p>
+</li>
+<li><p data-note="362">Battle Fever теперь даёт 4% увеличение скорости умений (ранее 5%).</p>
+</li>
+<li><p data-note="363">Bond of the Viper теперь даёт спутникам 10% шанс отравить цель при ударе (ранее 40%) и увеличивает силу накладываемого вами отравления на 16%.</p>
+</li>
+<li><p data-note="364">Dominion теперь даёт на 65% меньший эффект действующих на вас положительных эффектов Archon (ранее 50% уменьшение эффекта).</p>
+</li>
+<li><p data-note="365">Electrotherapy теперь даёт 20% увеличение длительности поражения электричеством. Убрано 5% увеличение скорости умений.</p>
+</li>
+<li><p data-note="366">Flare теперь даёт 15% урона в виде дополнительного урона от огня, если за последние 8 секунд вы потратили заряд выносливости (ранее 3% за каждый недавно потраченный заряд). Окружающие малые пассивные навыки теперь дают 18% увеличение урона от огня при том же условии (ранее 3% за каждый недавно потраченный заряд).</p>
+</li>
+<li><p data-note="367">The Frenzied Bear теперь даёт 25% увеличение урона и 5% увеличение скорости умений, если за последние 8 секунд вы потратили заряд ярости (ранее 30% и 10%, если заряд был потрачен недавно).</p>
+</li>
+<li><p data-note="368">Hale Traveller теперь даёт флаконам жизни 0,25 заряда в секунду (ранее 0,1) и увеличивает количество получаемых ими зарядов на 25% (ранее на 20%).</p>
+</li>
+<li><p data-note="369">Heavy Drinker теперь даёт эффект Guard на 4 секунды при действии на вас флакона жизни. Значение эффекта равно 8% объёма восстановления здоровья этим флаконом (ранее 8% от восстановления в секунду). Увеличение объёма восстановления здоровья флаконами теперь составляет 30% (ранее 20%).</p>
+</li>
+<li><p data-note="370">Honed Instincts теперь даёт 6% увеличение скорости умений (ранее 8%) и 10% увеличение скорости снарядов (ранее 8%).</p>
+</li>
+<li><p data-note="371">Lightning Quick теперь даёт 6% увеличение скорости атаки и сотворения чар для умений молнии (ранее 8%).</p>
+</li>
+<li><p data-note="372">Overwhelm теперь даёт 25% увеличение урона двуручным оружием (ранее 40%). Убрано 5% уменьшение скорости атаки.</p>
+</li>
+<li><p data-note="373">Refills теперь даёт флаконам жизни 0,33 заряда в секунду (ранее 0,15).</p>
+</li>
+<li><p data-note="374">Reinforced Rallying переработан. Установка знамени теперь снимает с вас все наносящие урон состояния. Значимость ауры умений знамён увеличена на 15%.</p>
+</li>
+<li><p data-note="375">Reinvigoration теперь также даёт 5% увеличение скорости умений и 20% увеличение длительности эффектов флаконов.</p>
+</li>
+<li><p data-note="376">Return to Nature теперь даёт 25% увеличение урона, если вы недавно убили врага, и 20% увеличение длительности эффекта умений растений (ранее 50% увеличение эффекта разрушения брони от разросшихся умений растений).</p>
+</li>
+<li><p data-note="377">Spirit of the Wolf теперь даёт 6% увеличение скорости умений в перевоплощённой форме (ранее 8%).</p>
+</li>
+<li><p data-note="378">Split the Earth теперь даёт применяемым вами умениям ударов по земле булавой 20% шанс вызвать 1 дополнительный повторный толчок (ранее 10%). Убраны 10% шанса нанести урон по соседним врагам ударами булавой.</p>
+</li>
+<li><p data-note="379">Staunching теперь даёт флаконам жизни 0,25 заряда в секунду (ранее 0,1).</p>
+</li>
+<li><p data-note="380">Swift Claw теперь даёт 8% увеличение скорости умений в перевоплощённой форме (ранее 10%).</p>
+</li>
+<li><p data-note="381">Symbol of Defiance переработан. Установка знамени восстанавливает 8% от максимума здоровья и 8% от максимума маны.</p>
+</li>
+<li><p data-note="382">Wellspring переработан. Даёт 40% увеличение восстановления маны от флаконов. 30% маны, восстанавливаемой флаконом, также восстанавливает здоровье.</p>
+</li>
+<li><p data-note="383">Увеличение бонуса критического урона от пассивных навыков, требовавших недавно потратить заряд энергии, теперь действует, если заряд был потрачен за последние 8 секунд.</p>
+</li>
+<li><p data-note="384">Увеличение брони от пассивных навыков, требовавших недавно потратить заряд выносливости, теперь действует, если заряд был потрачен за последние 8 секунд.</p>
+</li>
+<li><p data-note="385">Первые два малых пассивных навыка в стартовой области Monk теперь дают 10% увеличение урона от атак (ранее 4% увеличение скорости умений).</p>
+</li>
+<li><p data-note="386">Малые пассивные навыки на скорость атаки персонажа и его спутников теперь дают спутникам 3% увеличение скорости атаки (ранее 6%).</p>
+</li>
+<li><p data-note="387">Малые пассивные навыки на скорость атаки спутников теперь дают 5% увеличение скорости атаки (ранее 10%).</p>
+</li>
+<li><p data-note="388">Малые пассивные навыки на урон копьями теперь дают 12% увеличение урона копьями (ранее 10%).</p>
+</li>
+<li><p data-note="389">Малые пассивные навыки на урон хаосом теперь дают 13% увеличение урона хаосом (ранее 7%).</p>
+</li>
+</ul>
+<h2 id="s10" data-note="390">Изменения умений</h2>
+<ul>
+<li><p data-note="391">Арбалетные умения переработаны. Комбинации умений стали удобнее, гранаты лучше взаимодействуют с болтами, а сами болты стали полезнее.</p>
+</li>
+<li><p data-note="392">Арбалетные умения с боеприпасами теперь перезаряжаются, даже когда они не выбраны. У каждого свой срок перезарядки.</p>
+</li>
+<li><p data-note="393">Каждая выпущенная из арбалета граната теперь расходует один заряд перезарядки. Дополнительные гранаты вылетают быстрой очередью (ранее вылетали одновременно).</p>
+</li>
+<li><p data-note="394">Ядовитые облака больше не взрываются при контакте с подожжёнными врагами.</p>
+</li>
+<li><p data-note="395">Общий предел количества знамён заменён пределом в 1 знамя каждого вида. Для установки знамени требуется 100 Славы (ранее 200), а количество Славы за удар уменьшено вдвое. На всех уровнях камня знамёна действуют 10 секунд (ранее 6–9,8 секунды на уровнях 4–20). На уровнях камня 4–20 радиус аур знамён теперь составляет 4,5–6,1 м (ранее 6 м на всех уровнях). Атаки по уникальным монстрам дают на 50% меньше Славы для умений знамён.</p>
+</li>
+<li><p data-note="396">У многих умений булав штраф к скорости атаки заменён дополнительным временем атаки, зависящим от её скорости. С двуручными булавами такие умения, как правило, стали быстрее. С одноручными булавами скорость осталась примерно той же или немного выросла.</p>
+</li>
+<li><p data-note="397">Удары, усиленные предками, теперь призывают 2 предков. Улучшено поведение предков, призываемых каждым умением. Обычно они поражают ту же цель, что и вы. Их урон считается нанесённым вами, при этом они наносят на 50% меньше урона.</p>
+</li>
+<li><p data-note="398">Поддерживаемые умения с тегом Strike теперь могут получить усиление предков. Духи предков поддерживают умение столько же, сколько игрок. Для умений с тегом Sustained это время ограничено максимально допустимой длительностью их поддержания.</p>
+</li>
+<li><p data-note="399">Теперь игрок оплачивает затраты каждый раз, когда тотем использует умение.</p>
+</li>
+<li><p data-note="400">Тотемы и другие объекты, использующие умения за вас, теперь расходуют ваши заряды перезарядки умений (ранее у каждого была своя перезарядка). Они также могут расходовать ваши заряды и насыщения для соответствующих умений.</p>
+</li>
+<li><p data-note="401">Качество камней постоянных приспешников теперь также влияет на умения, которые приспешники применяют по команде. Ранее оно влияло только на постоянное умение, которым игрок призывает приспешника.</p>
+</li>
+<li><p data-note="402">У <a class="ent" href="https://poe2db.tw/us/Parry" target="_blank" rel="noopener">Parry</a> и Raise Shield теперь есть рост характеристик с 1-го по 20-й уровень камня (ранее был только 1-й уровень). Изменение не затрагивает существующие предметы.</p>
+</li>
+<li><p data-note="403">В описании повышения уровня умений приспешников теперь явно указано, что базовые характеристики соответствующего приспешника вырастут.</p>
+</li>
+<li><p data-note="404">Ancestral Warrior Totem больше не тратит ману на установку.</p>
+</li>
+<li><p data-note="405">Armour Breaker теперь использует 100% базовой скорости атаки (ранее 80%) и имеет 0,15 секунды дополнительного времени атаки. При парном оружии скорость атаки теперь на 30% больше (ранее на 40%). Убрано +0,2 м к дальности ударов ближнего боя. Качество теперь даёт на 0–20% больше разрушения брони (ранее 0–20% увеличение).</p>
+</li>
+<li><p data-note="406">Одноимённое умение от пассивного навыка Восхождения Archon of Chayula теперь имеет тег Sustained.</p>
+</li>
+<li><p data-note="407">Boneshatter теперь использует 100% базовой скорости атаки (ранее 60%) и имеет 0,45 секунды дополнительного времени атаки. Убрано +0,2 м к дальности ударов ближнего боя.</p>
+</li>
+<li><p data-note="408">Forge Hammer теперь использует 100% базовой скорости атаки (ранее 70%) и имеет 0,3 секунды дополнительного времени атаки.</p>
+</li>
+<li><p data-note="409">Sunder теперь сохраняет инерцию, если применить его в движении.</p>
+</li>
+<li><p data-note="410">На уровнях камня 7–20 болты Artillery Ballista теперь наносят 29–52% базового урона от атаки (ранее 24–40%). У баллисты на 35% меньше здоровья.</p>
+</li>
+<li><p data-note="411">На взрыв Bone Offering теперь правильно действуют модификаторы области действия.</p>
+</li>
+<li><p data-note="412">Boneshatter теперь даёт заряды выносливости за оглушение врагов. За обычного или волшебного монстра даётся 1 заряд, за редкого — 2, за уникального — 3.</p>
+</li>
+<li><p data-note="413">На уровнях камня 14–20 Charge Regulation при наличии заряда энергии даёт 27–30% увеличение шанса критического удара (ранее шанс был на 24–26% больше), а при наличии заряда ярости — 18–19% увеличение скорости атаки (ранее 24–25%).</p>
+</li>
+<li><p data-note="414">Cluster Grenade теперь расходует 5 единиц перегрева (ранее 15).</p>
+</li>
+<li><p data-note="415">Corrupting Cry переработан под новую механику Corrupted Blood. Теперь накладывает 21–1033 единицы Corrupted Blood в зависимости от уровня основного камня. На уникальных врагов накладывается на 50% больше Corrupted Blood.</p>
+</li>
+<li><p data-note="416">При успешном добивании врага Cull The Weak теперь поражает дополнительные цели.</p>
+</li>
+<li><p data-note="417">Затраты маны Dark Effigy уменьшены на 70%.</p>
+</li>
+<li><p data-note="418">Базовые затраты маны Detonating Arrow уменьшены на 20%.</p>
+</li>
+<li><p data-note="419">Earthquake больше не даёт 100% увеличения силы создаваемой им зубчатой земли. Задержка до её извержения теперь считается временем до детонации (ранее длительностью эффекта умения). Новую область зубчатой земли можно создать поверх существующей. Скорость атаки теперь составляет 100% базовой (ранее 75%), дополнительное время атаки — 0,2 секунды.</p>
+</li>
+<li><p data-note="420">Earthshatter теперь использует 100% базовой скорости атаки (ранее 80%) и имеет 0,1 секунды дополнительного времени атаки. При атаке персонаж теперь делает шаг вперёд, как при использовании Volcanic Fissure.</p>
+</li>
+<li><p data-note="421">Ледяная волна Elemental Sundering, исходящая от уникального врага, больше не наносит на 50% больше урона.</p>
+</li>
+<li><p data-note="422">На уровнях камня 1–20 Essence Drain теперь наносит 7,8–454,8 урона хаосом в секунду (ранее 9,2–443,5).</p>
+</li>
+<li><p data-note="423">Explosive Grenade теперь расходует 5 единиц перегрева (ранее 15).</p>
+</li>
+<li><p data-note="424">При попадании по подожжённому врагу Explosive Shot теперь вызывает взрыв вокруг него. Урон взрыва равен доле от урона в секунду его поджога. Само умение больше не может поджигать.</p>
+</li>
+<li><p data-note="425">Разрушение брони за каждый усиленный удар Ferocious Roar уменьшено примерно на 30%.</p>
+</li>
+<li><p data-note="426">Взрывы Fragmentation Rounds, исходящие от уникальных врагов, больше не наносят на 50% больше урона от ударов.</p>
+</li>
+<li><p data-note="427">Базовые затраты маны Fury of the Mountain уменьшены на 25%.</p>
+</li>
+<li><p data-note="428">Galvanic Shards переименовано в Shockburst Shards†. При попадании по врагу под действием шока умение теперь создаёт волну урона. Множитель «больше урона» и область действия растут с числом попавших в цель осколков. Умение больше не накладывает шок, не накапливает поражение электричеством и не поражает цели по цепи. Теперь это умение 9-го ранга (ранее 5-го).</p>
+</li>
+<li><p data-note="429">На уровнях камня 7–20 взрыв Gas Arrow теперь наносит 307–876% урона от атаки (ранее 147–281%), а ядовитое облако — 273–779% (ранее 115–218%).</p>
+</li>
+<li><p data-note="430">Базовый радиус Gas Grenade на всех уровнях камня составляет 1,8 м (ранее 1,4–2 м). Число зарядов перезарядки растёт с уровнем камня и достигает 6 на 20-м уровне (ранее 3 на всех уровнях). Ядовитое облако распространяется быстрее, а его область действия растёт с уровнем камня. На уровнях камня 5–20 взрыв теперь наносит 261–735% урона от атаки (ранее 218–612%), а облако — 232–779% (ранее 218–612%).</p>
+</li>
+<li><p data-note="431">При расходовании заморозки на враге Glacial Cascade теперь наносит на 250% больше урона (ранее на 250% больше по неуникальным врагам и на 425% больше по уникальным).</p>
+</li>
+<li><p data-note="432">Привязанные к кристаллам души от His Grave Command уникального посоха The Unborn Lich приспешники-нежить теперь получают множитель «больше урона» в зависимости от числа ваших приспешников-нежити. Привязанные к кристаллам души монстры теперь корректно учитываются как приспешники-нежить.</p>
+</li>
+<li><p data-note="433">Модификаторы длительности больше не влияют на время до падения молота Hammer of the Gods.</p>
+</li>
+<li><p data-note="434">На уровнях камня 4–20 Herald of Ash теперь использует 30–49% избыточного урона как эквивалент урона от огня для расчёта поджога. Ранее поджог наносил в секунду урон от огня в размере 17,67–23% от избыточного урона. Работа умения в остальном прежняя. Изменение исправляет несколько ошибок, мешавших поджогу срабатывать должным образом.</p>
+</li>
+<li><p data-note="435">На уровнях камня 4–20 Herald of Blood теперь даёт 10–29% увеличение силы накладываемого вами кровотечения. Убраны 43–59% шанса усугубить кровотечение.</p>
+</li>
+<li><p data-note="436">Разрыв брони от High Velocity Rounds теперь длится столько же, сколько разрушение брони (15 секунд). Повторное наложение обновляет длительность.</p>
+</li>
+<li><p data-note="437">Ice-Tipped Arrows теперь может вызвать не более одного ледяного осколка на врага за применение.</p>
+</li>
+<li><p data-note="438">Incendiary Shot теперь расходует 5 единиц перегрева (ранее 15).</p>
+</li>
+<li><p data-note="439">Дожигание от Infernal Cry теперь наносит урон от атаки, рассчитанный по урону оружия. На уровнях камня 3–20 оно наносит 61–181% урона от атаки (ранее использовался базовый урон от атак огнём).</p>
+</li>
+<li><p data-note="440">На уровнях камня 1–20 Killing Palm теперь позволяет совершить рывок и нанести удар ещё по 2–4 подходящим целям. Ранее у дополнительных рывков по ошибке не было предела, поэтому умение могло последовательно поразить множество врагов.</p>
+</li>
+<li><p data-note="441">На уровнях камня 1–20 Leylines теперь даёт на 10–29% больше урона, пока вы стоите на силовой линии (ранее только урона от чар).</p>
+</li>
+<li><p data-note="442">В описание Magma Barrier добавлено уточнение, что модификаторы скорости восстановления перезарядки также влияют на время наполнения. Время накопления теперь считается интервалом между срабатываниями, на который действуют модификаторы перезарядки. Для полного наполнения теперь нужно 4 секунды (ранее 8).</p>
+</li>
+<li><p data-note="443">Mantra of Destruction теперь считается чарами.</p>
+</li>
+<li><p data-note="444">Mirage Archer переименовано в Projected Mirage†.</p>
+</li>
+<li><p data-note="445">Когда зеркало от Mirror of Refraction уникального посоха Atziri's Rule разбивается, дополнительные снаряды больше не могут сработать.</p>
+</li>
+<li><p data-note="446">Mist Raven от уникального нагрудного доспеха The Auspex надёжнее выбирает в первую очередь врагов, которых можно добить.</p>
+</li>
+<li><p data-note="447">Molten Blast теперь использует 100% базовой скорости атаки (ранее 75%) и имеет 0,2 секунды дополнительного времени атаки. При наложении поджога умение также разрушает броню на величину, равную 50% урона поджога.</p>
+</li>
+<li><p data-note="448">Время перезарядки Mortar Cannon теперь равно времени перезарядки вставленного умения гранаты. Длительность теперь составляет 12 секунд (ранее 8), а здоровья на 35% меньше. Затраты на установку и затраты маны усиленного умения гранаты на 50% меньше. Исправлено расхождение: в описании был указан предел в 1 Mortar Cannon, хотя по умолчанию фактически можно было установить 2.</p>
+</li>
+<li><p data-note="449">На уровнях камня 8–20 Overwhelming Presence даёт врагам в области вашего присутствия на 18–24% меньший порог стихийных состояний и на 19–25% меньший порог оглушения. Ранее оба порога уменьшались аддитивно.</p>
+</li>
+<li><p data-note="450">У Pinnacle of Power от уникального жезла Adonia's Ego убран эффект, дававший 5 секунд длительности положительного эффекта за каждый потраченный заряд энергии. Базовая длительность эффекта теперь составляет 12 секунд.</p>
+</li>
+<li><p data-note="451">Plague Bearer теперь постоянно накапливает урон в зависимости от силы ваших отравлений, которые всё ещё действуют на цели. Модификаторы урона больше не влияют на урон Plague Bearer, поскольку при расчёте уже используется урон отравления с учётом модификаторов. Теперь накапливается 6% ожидаемого урона отравления (ранее 4%). На уровнях камня 4–20 предел накопления теперь составляет 296–22 886 (ранее 197–15 257).</p>
+</li>
+<li><p data-note="452">Чтобы избежать случайной отмены, Plasma Blast больше нельзя отменить после достижения 90% заряда. Умение продолжит заряжаться до 100%, а затем выпустит болт.</p>
+</li>
+<li><p data-note="453">Rapid Shot теперь продолжает стрелять, достигнув предела перегрева.</p>
+</li>
+<li><p data-note="454">Refutation больше нельзя получить.</p>
+</li>
+<li><p data-note="455">При обездвиживании врага Remnants of Kalguur теперь с вероятностью 50% создаёт осколок (ранее срабатывало только при оглушении). Бонусы качества от Advanced Thaumaturgy класса Gemling Legionnaire теперь применяются правильно.</p>
+</li>
+<li><p data-note="456">Righteous Descent от уникального копья The Ordained теперь корректно поддерживается камнями, которые усиливают умения с прыжком.</p>
+</li>
+<li><p data-note="457">Shockburst Rounds переименовано в Galvanic Rounds†. Умение теперь может накладывать шок. При попадании по врагу выпускает цепной луч молнии. На уровнях камня 1–20 наносит 30–190% урона от атаки (ранее 10–36%). Шанс наложить шок на 400% больше. Луч наносит столько же урона, сколько снаряд, и может совершить два перехода по цепи. Теперь это умение 5-го ранга (ранее 11-го).</p>
+</li>
+<li><p data-note="458">Затраты маны Shockwave Totem уменьшены на 70%.</p>
+</li>
+<li><p data-note="459">На уровнях камня 9–20 выстрел Siege Ballista теперь наносит 54–87% урона от атаки (ранее 44–66%), а взрыв — 108–174% (ранее 88–132%). Длительность теперь составляет 12 секунд (ранее 8), а здоровья на 35% меньше.</p>
+</li>
+<li><p data-note="460">Snipe сохраняет скрытность до выпуска стрелы. Базовые затраты маны уменьшены на 50%. На уровнях камня 3–20 ледяной взрыв теперь наносит 484–2337% урона от атаки (ранее 764–3067%). Взрыв, исходящий от уникального врага, больше не наносит на 33–70% больше урона от ударов.</p>
+</li>
+<li><p data-note="461">Взрывы Snap, исходящие от уникальных врагов, больше не наносят на 50% больше урона от ударов.</p>
+</li>
+<li><p data-note="462">Базовые затраты Soaring Midnight от уникального щита Nightfall теперь равны 0, поэтому на них могут влиять модификаторы базовых затрат из других источников. Изменение не затрагивает Embrace the Fall.</p>
+</li>
+<li><p data-note="463">Теперь по Stormblast Bolts можно попасть цепным выстрелом и подорвать их, например, если цепь Galvanic Rounds† перейдёт на болт. На уровнях камня 9–20 взрыв теперь наносит 267–632% урона от атаки (ранее 222–470%). При подрыве умением-детонатором урон на 30% больше. Теперь это умение 11-го ранга (ранее 9-го).</p>
+</li>
+<li><p data-note="464">У малых звёзд The Stars Answer от уникального жезла Runeseeker's Call базовый шанс критического удара теперь составляет 11% (ранее 8%), у больших — 14% (ранее 12%). На 20-м уровне камня малая звезда наносит 245–368 физического урона и столько же урона от холода (ранее по 240–361), большая — по 394–592 физического урона и урона от холода (ранее по 361–451). У звёзд обоих размеров уменьшен прирост урона за уровень умения. Базовый радиус области действия малых звёзд теперь составляет 1 м (ранее 0,8 м), больших — 1,7 м (ранее 1,4 м).</p>
+</li>
+<li><p data-note="465">Tornado теперь наносит на 50% больше физического урона на всех уровнях камня.</p>
+</li>
+<li><p data-note="466">На уровнях камня 13–20 взрывы нарывов Toxic Domain теперь наносят 82–110% урона от атаки (ранее 84–119%). Также изменён рост характеристик взрывов с уровнем. Раньше с повышением уровня камня росло количество урона от отравления, нужного для более быстрого взрыва. Из-за этого игроки могли оставлять Toxic Domain на низком уровне, чтобы нарывы взрывались достаточно быстро. Теперь эффект выражен гораздо слабее, хотя всё ещё возможен.</p>
+</li>
+<li><p data-note="467">На уровнях камня 5–20 взрывы нарывов Toxic Growth теперь наносят 45–93% урона от атаки (ранее 46–100%). Также изменён рост характеристик взрывов с уровнем. Раньше с повышением уровня камня росло количество урона от отравления, нужного для более быстрого взрыва. Из-за этого игроки могли оставлять Toxic Growth на низком уровне, чтобы нарывы взрывались достаточно быстро. Теперь эффект выражен гораздо слабее, хотя всё ещё возможен.</p>
+</li>
+<li><p data-note="468">На уровнях камня 1–20 Twister теперь наносит 65–171% урона от атаки (ранее 80–232%).</p>
+</li>
+<li><p data-note="469">Volcanic Fissure теперь использует 100% базовой скорости атаки (ранее 80%) и имеет 0,15 секунды дополнительного времени атаки.</p>
+</li>
+<li><p data-note="470">Качество Whirling Assault теперь даёт на 30% больше накопления оглушения (ранее 20% увеличение скорости атаки).</p>
+</li>
+<li><p data-note="471">Изменены дополнительные эффекты качества от пассивного навыка Восхождения Advanced Thaumaturgy класса Gemling Legionnaire для следующих умений.</p>
+</li>
+<li><p data-note="472">Ancestral Warrior Totem — 6% увеличение скорости атаки за каждый активный тотем (ранее 50% увеличение здоровья тотемов).</p>
+</li>
+<li><p data-note="473">Arctic Armour — 5% увеличение брони за каждую стадию (ранее 20%).</p>
+</li>
+<li><p data-note="474">Ball Lightning — +10% к шансу выпустить 8 дополнительных снарядов по кругу (ранее скорость снарядов была на 30% меньше).</p>
+</li>
+<li><p data-note="475">Berserk — +5 к максимуму ярости (ранее +8).</p>
+</li>
+<li><p data-note="476">Bone Cage — область действия на 20% больше (ранее сила накладываемого кровотечения была на 40% больше).</p>
+</li>
+<li><p data-note="477">Boneshatter — область действия на 20% больше (ранее +2 м к радиусу).</p>
+</li>
+<li><p data-note="478">Bonestorm — сила пронзания на 60% больше (ранее 20% шанс не потерять заряд при использовании).</p>
+</li>
+<li><p data-note="479">Briarpatch — область действия на 20% больше (ранее +0,6 м к радиусу).</p>
+</li>
+<li><p data-note="480">Conductive Runes — область действия на 20% больше (ранее +0,6 м к радиусу).</p>
+</li>
+<li><p data-note="481">Contagion — область действия на 20% больше (ранее на 50%).</p>
+</li>
+<li><p data-note="482">Cluster Grenade — 10% урона в виде дополнительного урона от холода и 10% урона в виде дополнительного урона от молнии (ранее время до детонации было уменьшено на 40%).</p>
+</li>
+<li><p data-note="483">Despair — область действия на 20% больше (ранее затраты маны уменьшались на 50%).</p>
+</li>
+<li><p data-note="484">Detonate Living — область действия на 20% больше (ранее +0,4 м к радиусу).</p>
+</li>
+<li><p data-note="485">Ember Fusillade — длительность на 40% меньше, урон на 20% меньше (ранее 40% уменьшение длительности и на 20% меньшая скорость сотворения чар).</p>
+</li>
+<li><p data-note="486">Enfeeble — область действия на 20% больше (ранее затраты маны уменьшались на 50%).</p>
+</li>
+<li><p data-note="487">Explosive Spear — 25% урона в виде дополнительного урона от огня (ранее 20% шанс не потерять заряд при использовании).</p>
+</li>
+<li><p data-note="488">Falling Thunder — 20% увеличение силы накладываемого шока (ранее 20% шанс не потратить заряд).</p>
+</li>
+<li><p data-note="489">Flameblast — сила наносящих урон состояний на 10% больше за каждую стадию (ранее на 40%).</p>
+</li>
+<li><p data-note="490">Flicker Strike — на 30% больше урона по врагам с полным здоровьем (ранее 20% шанс не потерять заряд при использовании).</p>
+</li>
+<li><p data-note="491">Freezing Mark — положительный эффект теперь даёт +10% к доле урона, получаемой в виде дополнительного урона от холода (ранее затраты маны уменьшались на 50%).</p>
+</li>
+<li><p data-note="492">Frostbolt — +10% к шансу выпустить 8 дополнительных снарядов по кругу (ранее скорость снарядов была на 40% больше).</p>
+</li>
+<li><p data-note="493">Frost Wall — 100% увеличение здоровья ледяных кристаллов (ранее 400%).</p>
+</li>
+<li><p data-note="494">Frostflame Nova — бонус урона по замороженным врагам составляет 40% (ранее 20%).</p>
+</li>
+<li><p data-note="495">Fury of the Mountain — +3 к пределу количества разломов (ранее скорость атаки была на 20% больше).</p>
+</li>
+<li><p data-note="496">Glacial Bolt — область действия на 20% больше (ранее +1 м к радиусу).</p>
+</li>
+<li><p data-note="497">Glacial Cascade — область действия на 20% больше (ранее скорость атаки была на 20% больше).</p>
+</li>
+<li><p data-note="498">Glacial Lance — 25% урона в виде дополнительного урона от холода (ранее 20% шанс не потерять заряд при использовании).</p>
+</li>
+<li><p data-note="499">Hailstorm Rounds — длительность заморозки на 40% больше (ранее пробивало 60% сопротивления холоду).</p>
+</li>
+<li><p data-note="500">Hand of Chayula — 20% урона в виде дополнительного урона хаосом (ранее затраты маны уменьшались на 50%).</p>
+</li>
+<li><p data-note="501">Hammer of the Gods — 25% шанс не потратить Славу (ранее 50%).</p>
+</li>
+<li><p data-note="502">Herald of Blood — положительный эффект теперь даёт 20% увеличение физического урона (ранее 15%).</p>
+</li>
+<li><p data-note="503">Ice Nova — 20% шанс не потратить насыщение (ранее 40%).</p>
+</li>
+<li><p data-note="504">Infernal Cry — область действия на 20% больше (ранее +3 м к радиусу).</p>
+</li>
+<li><p data-note="505">Leylines — область действия на 20% больше (ранее +1 м к радиусу).</p>
+</li>
+<li><p data-note="506">Lightning Rod — +2 к пределу количества громоотводов (ранее скорость атаки была на 20% больше).</p>
+</li>
+<li><p data-note="507">Lightning Conduit — ещё 2 молнии, если в области цели есть враги под действием шока (ранее 4).</p>
+</li>
+<li><p data-note="508">Lightning Warp — скорость сотворения чар на 20% больше (ранее на 40%).</p>
+</li>
+<li><p data-note="509">Lunar Assault — длительность заморозки на 40% больше (ранее пробивало 20% сопротивления холоду).</p>
+</li>
+<li><p data-note="510">Oil Barrage — 25% урона в виде дополнительного урона от молнии (ранее 20% шанс не потерять заряд при использовании).</p>
+</li>
+<li><p data-note="511">Perfect Strike — на 30% больше урона по тяжело оглушённым врагам (ранее скорость атаки была на 40% больше).</p>
+</li>
+<li><p data-note="512">Rapid Shot — скорость атаки на 20% больше (ранее +30 к пределу перегрева).</p>
+</li>
+<li><p data-note="513">Sunder — удар по цели с полностью разрушенной бронёй накладывает разрыв брони и дополнительно увеличивает получаемый целью физический урон на 10% (ранее скорость атаки была на 20% больше).</p>
+</li>
+<li><p data-note="514">Shockchain Arrow — на 5% больше урона от снарядов за каждый оставшийся переход по цепи (ранее скорость атаки была на 20% больше).</p>
+</li>
+<li><p data-note="515">Skyfall — 40% увеличение урона по замороженным врагам (ранее 20%).</p>
+</li>
+<li><p data-note="516">Spark — выпускает 3 дополнительных снаряда (ранее 4).</p>
+</li>
+<li><p data-note="517">Spearfield — +20 к пределу количества активных копий (ранее скорость атаки была на 20% больше).</p>
+</li>
+<li><p data-note="518">Spiral Volley — 20% шанс удвоить эффекты, полученные за расход зарядов (ранее 30%).</p>
+</li>
+<li><p data-note="519">Storm Wave — область действия на 20% больше (ранее +4 м к радиусу).</p>
+</li>
+<li><p data-note="520">Supercharged Slam — накопление оглушения на 100% больше (ранее на 300%).</p>
+</li>
+<li><p data-note="521">Twister — длительность на 20% больше (ранее скорость снарядов была на 20% больше).</p>
+</li>
+<li><p data-note="522">Thunderous Leap — 20% шанс вызвать повторный толчок (ранее 40%).</p>
+</li>
+<li><p data-note="523">Unearth — скорость атаки приспешников на 30% больше (ранее на 50%).</p>
+</li>
+<li><p data-note="524">Voltaic Mark — положительный эффект теперь даёт +10% к доле урона, получаемой в виде дополнительного урона от молнии (ранее затраты маны уменьшались на 50%).</p>
+</li>
+<li><p data-note="525">Vulnerability — область действия на 20% больше (ранее затраты маны уменьшались на 50%).</p>
+</li>
+<li><p data-note="526">Walking Calamity — 25% шанс не потратить Славу (ранее 50%).</p>
+</li>
+<li><p data-note="527">Whirlwind Lance — +15% к доле урона стихийных вихрей, получаемой в виде дополнительного урона соответствующей стихии (ранее 50%).</p>
+</li>
+<li><p data-note="528">Whirling Slash — +15% к доле урона стихийных вихрей, получаемой в виде дополнительного урона соответствующей стихии (ранее скорость атаки была на 10% больше).</p>
+</li>
+<li><p data-note="529">Wind Dancer — на 40% больше урона за каждую стадию (ранее на 50%).</p>
+</li>
+</ul>
+<h2 id="s11" data-note="530">Изменения камней поддержки</h2>
+<ul>
+<li><p data-note="531">Камни поддержки с эффектом срабатывания, который прежде наносил только урон от атак или только урон от чар, теперь могут поддерживать и атаки, и чары. Их эффект наносит урон соответствующего типа. Изменение затрагивает Accelerated Growth, Accelerated Growth II, Catalysing Elements, Electromagnetism, Fan the Flames I, Fan the Flames II, Mana Flare, Living Lightning I, Living Lightning II и Static Shocks.</p>
+</li>
+<li><p data-note="532">Камни поддержки больше не предполагают, что любая атака может нанести удар по врагу. Поэтому многие камни больше не будут поддерживать атаки, которые сами не могут наносить удары. Сейчас к ним относятся Hollow Form и метание ловушек. Там, где это применимо, камни по-прежнему могут поддерживать умения, вставленные в слот Hollow Form, или умения, срабатывающие от ловушек. Изменение устраняет случаи, когда камень можно вставить в слот, но фактически наносящее урон умение не получало его эффекта. Например, раньше в Hollow Form можно было вставить Inexorable Critical без какого-либо эффекта. Описания многих камней поддержки атак обновлены.</p>
+</li>
+<li><p data-note="533">Accelerated Growth I. Срабатывающий взрыв наносит 3–5 физического урона на 1-м уровне и 150–225 на 20-м (ранее 4–6 и 111–167 соответственно).</p>
+</li>
+<li><p data-note="534">Accelerated Growth II переименован в Malignant Growth†. Срабатывающий взрыв больше не ослепляет врагов. Радиус взрыва составляет 2,5 м (ранее 1,8 м), а задержка — 3 секунды (ранее 1,2). Взрыв наносит 5–7 физического урона на 1-м уровне и 225–338 на 20-м (ранее 4–6 и 111–167 соответственно).</p>
+</li>
+<li><p data-note="535">Acrimony. Множитель расхода составляет 120% (ранее 100%). Скорость регенерации здоровья врагов, получающих постепенный урон от поддерживаемого умения, уменьшена на 100% (ранее на 50%). Поддерживаемые умения наносят на 20% больше постепенного урона. Оба эффекта применяются к постепенному урону, который не вызван состояниями.</p>
+</li>
+<li><p data-note="536">Admixture больше нельзя получить.</p>
+</li>
+<li><p data-note="537">Armour Break I, II и III больше нельзя получить. Уже существующие камни дают тот же эффект, что и Break Endurance, и относятся к тому же семейству.</p>
+</li>
+<li><p data-note="538">Armour Demolisher I и Armour Demolisher II теперь поддерживают умения, способные наносить удары.</p>
+</li>
+<li><p data-note="539">Armour Explosion. Урон растёт с уровнем основного камня. На уровнях 1–20 взрыв наносит 75–365% урона от атаки (ранее 30% урона обычной атаки). Радиус взрыва составляет 1,6 м (ранее 1,4 м).</p>
+</li>
+<li><p data-note="540">Atziri's Allure. Убран штраф, из-за которого эффект проклятий поддерживаемых умений был на 20% слабее.</p>
+</li>
+<li><p data-note="541">Behead I. При убийстве редкого монстра поддерживаемым ударным умением вы получаете одно его свойство на 30 секунд (ранее на 20).</p>
+</li>
+<li><p data-note="542">Bhatair's Vengeance теперь поддерживает умения, которые вы применяете сами или активируете срабатыванием (ранее только умения, которые вы применяли сами).</p>
+</li>
+<li><p data-note="543">Biting Frost I. Убрано свойство, которое давало поддерживаемым умениям на 20% больше урона по замороженным уникальным врагам.</p>
+</li>
+<li><p data-note="544">Biting Frost II. Убрано свойство, которое давало поддерживаемым умениям на 20% больше урона по замороженным уникальным врагам.</p>
+</li>
+<li><p data-note="545">Bleed I, Bleed II, Bleed III и Bleed IV больше нельзя получить.</p>
+</li>
+<li><p data-note="546">Blind I переименован в Ambush†. Поддерживаемое умение ослепляет врага ударом при полном здоровье врага (ранее ослепляло любого задетого врага).</p>
+</li>
+<li><p data-note="547">Blind II переименован в Blind Potency†. Удары поддерживаемого умения больше не накладывают ослепление. Эффект ослепления, накладываемого поддерживаемыми умениями, увеличен на 40% (ранее на 20%).</p>
+</li>
+<li><p data-note="548">Blindside больше нельзя получить.</p>
+</li>
+<li><p data-note="549">Bounty переработан. Убийство врага поддерживаемым умением даёт по 5 зарядов флакону здоровья, флакону маны и оберегу. Через 4 секунды после убийства каждый из них получает ещё по 10 зарядов.</p>
+</li>
+<li><p data-note="550">Bounty II больше нельзя получить.</p>
+</li>
+<li><p data-note="551">Brambleslam. Урон от атаки срабатывающего умения теперь растёт с уровнем поддерживаемого умения и на 20-м уровне составляет 50–109% урона оружия (ранее 35% урона обычной атаки независимо от уровня).</p>
+</li>
+<li><p data-note="552">Branching Fissures больше нельзя получить.</p>
+</li>
+<li><p data-note="553">Break Endurance снова доступен. Когда поддерживаемое умение полностью разрушает броню врага, за каждую единицу его уровня угрозы прибавляется 10% к шансу с переполнением получить заряд выносливости.</p>
+</li>
+<li><p data-note="554">Break Posture снова можно получить.</p>
+</li>
+<li><p data-note="555">Brittle Armour. Полное разрушение брони поддерживаемым умением теперь также увеличивает получаемый целью урон от ударов холодом.</p>
+</li>
+<li><p data-note="556">Brutality I. Поддерживаемые умения получают 25% урона в виде дополнительного физического урона и наносят на 50% меньше урона от стихий. Ранее они наносили на 25% больше физического урона и не могли наносить урон от стихий или хаоса.</p>
+</li>
+<li><p data-note="557">Brutality II. Поддерживаемые умения получают 30% урона в виде дополнительного физического урона и наносят на 50% меньше урона от стихий. Ранее они наносили на 30% больше физического урона и не могли наносить урон от стихий или хаоса.</p>
+</li>
+<li><p data-note="558">Brutality III переименован в Brute Force†. Убран 20%-й шанс игнорировать снижение получаемого врагом физического урона при ударе поддерживаемым умением.</p>
+</li>
+<li><p data-note="559">Brutus' Brain больше нельзя получить.</p>
+</li>
+<li><p data-note="560">Caltrops. Урон от атаки срабатывающего умения теперь растёт с уровнем поддерживаемого умения и на 20-м уровне составляет 75–234% урона оружия (ранее 75% урона обычной атаки независимо от уровня).</p>
+</li>
+<li><p data-note="561">Catha's Brilliance больше нельзя получить.</p>
+</li>
+<li><p data-note="562">Catharsis больше нельзя получить. Уже существующие камни будут удалены при входе в игру.</p>
+</li>
+<li><p data-note="563">Cold Penetration больше нельзя получить. Уже существующие камни заменены новым камнем поддержки Elemental Penetration†.</p>
+</li>
+<li><p data-note="564">Combo Finisher I. Поддерживаемые умения теряют комбо, если не получали очки комбо в течение 6 секунд (ранее 4), наносят на 40% больше урона (ранее на 25%) и требуют 5 очков комбо для применения (ранее 3).</p>
+</li>
+<li><p data-note="565">Combo Finisher II. Поддерживаемые умения теряют комбо, если не получали очки комбо в течение 8 секунд (ранее 6), и наносят на 50% больше урона (ранее на 40%).</p>
+</li>
+<li><p data-note="566">Commiserate больше нельзя получить.</p>
+</li>
+<li><p data-note="567">Controlled Destruction. Поддерживаемые чары наносят ударами на 30% больше урона (ранее на 25%).</p>
+</li>
+<li><p data-note="568">Cooldown Recovery I увеличивает скорость перезарядки поддерживаемых умений на 30% (ранее на 25%).</p>
+</li>
+<li><p data-note="569">Cooldown Recovery II увеличивает скорость перезарядки поддерживаемых умений на 40% (ранее на 30%).</p>
+</li>
+<li><p data-note="570">Corrosion разрушает броню в размере 30% урона от яда (ранее 80%).</p>
+</li>
+<li><p data-note="571">Crater. Урон от атаки срабатывающего умения теперь растёт с уровнем поддерживаемого умения и на 20-м уровне составляет 50–109% урона оружия (ранее 35% урона обычной атаки независимо от уровня). Разлом сохраняется 10 секунд (ранее 6).</p>
+</li>
+<li><p data-note="572">Crazed Minions. Поддерживаемые приспешники наносят на 40% больше урона, если недавно возродились (ранее на 30%). Множитель расхода составляет 100% (ранее 115%).</p>
+</li>
+<li><p data-note="573">Crescendo II. Скорость атак поддерживаемым умением увеличена на 25% для всех ударов, кроме завершающего (ранее к скорости применялся множитель «на 15% больше»).</p>
+</li>
+<li><p data-note="574">Crescendo III переименован в Ancestral Crescendo†.</p>
+</li>
+<li><p data-note="575">Culmination I и Culmination II теперь поддерживают умения, которые вы применяете сами.</p>
+</li>
+<li><p data-note="576">Deadly Resolve. На уровнях камня 1–20 наносит 90–438% урона от атаки (ранее 90–367%).</p>
+</li>
+<li><p data-note="577">Decaying Hex. Profane Decay теперь накладывает ослабление без собственного урона, которое непрерывно накладывает Decay (ранее наносило постепенный урон хаосом).</p>
+</li>
+<li><p data-note="578">Delayed Reaction теперь задаёт базовую длительность в 2 секунды помехам, у которых ранее отсутствовала длительность.</p>
+</li>
+<li><p data-note="579">Derange. Теперь поддерживаемые умения дополнительно расходуют энергетический щит в размере 100% расхода маны и наносят на 30% больше постепенного урона, не вызванного состояниями. Убраны дополнительный расход энергетического щита в размере показателя интеллекта и множитель, дававший на 8% больше такого постепенного урона за каждые 100 интеллекта. Камень теперь также может поддерживать умения с поддержанием.</p>
+</li>
+<li><p data-note="580">Double Barrel I и Double Barrel III. Множитель расхода обоих камней составляет 100% (ранее 110%).</p>
+</li>
+<li><p data-note="581">Double Barrel II. Множитель расхода составляет 100% (ранее 110%). Убраны автоматическая перезарядка при сильном оглушении врага поддерживаемым умением и штраф в виде на 20% меньшей скорости перезарядки.</p>
+</li>
+<li><p data-note="582">Dreamer's Knell. Урон от атаки срабатывающего умения теперь растёт с уровнем поддерживаемого умения и на 20-м уровне составляет 40–125% урона оружия (ранее 40% урона обычной атаки независимо от уровня).</p>
+</li>
+<li><p data-note="583">Electrocute. Поддерживаемые умения теперь могут накладывать шок.</p>
+</li>
+<li><p data-note="584">Embitter. Множитель расхода составляет 100% (ранее 120%).</p>
+</li>
+<li><p data-note="585">Empowered Sparks I переименован в Charged Spark†. При создании заряда энергии поддерживаемым умением вы получаете эффект, благодаря которому следующие три применения чар вызывают срабатывание Charged Spark† (ранее эффект усиливал три атаки). Расходовать Cold <a class="ent" href="https://poe2db.tw/us/Infusion" target="_blank" rel="noopener">Infusion</a> для насыщения Charged Spark† холодом больше нельзя.</p>
+</li>
+<li><p data-note="586">Empowered Sparks II переименован в Polar Spark† и переработан. При создании заряда энергии поддерживаемым умением вы получаете эффект, благодаря которому следующие три применения чар вызывают срабатывание Polar Spark†.</p>
+</li>
+<li><p data-note="587">Encroaching Ground. Радиус теперь на 10% больше за каждую секунду, вплоть до 50% больше (ранее область действия увеличивалась на 20% в секунду, вплоть до 100%).</p>
+</li>
+<li><p data-note="588">Enduring Impact I переработан. Когда поддерживаемое умение сильно оглушает врага, за каждую единицу его уровня угрозы прибавляется 10% к шансу с переполнением получить заряд выносливости.</p>
+</li>
+<li><p data-note="589">Enduring Impact II переработан. Когда поддерживаемое умение сильно оглушает врага, за каждую единицу его уровня угрозы прибавляется 15% к шансу с переполнением получить заряд выносливости.</p>
+</li>
+<li><p data-note="590">Eonyr's Thunder. У срабатывающего взрыва Voltaic Fulmination больше нет перезарядки, а его параметры больше не зависят от уровня основного камня. В описании уточнено, что он не накапливает электризацию. Взрыв наносит урон молнией в размере 15% максимума здоровья трупа (ранее 5–14%). Радиус взрыва составляет 2 м (ранее 1,5–2,1 м).</p>
+</li>
+<li><p data-note="591">Eternal Flame I. Убран штраф, из-за которого сила воспламеняемости была на 25% ниже. Теперь длительность поджога на врагах увеличена на 75% (ранее на 100%).</p>
+</li>
+<li><p data-note="592">Eternal Flame III переименован в Inferno† и выделен в отдельное семейство камней поддержки.</p>
+</li>
+<li><p data-note="593">Excise больше нельзя получить.</p>
+</li>
+<li><p data-note="594">Exploit Weakness. Множитель расхода составляет 120% (ранее 130%).</p>
+</li>
+<li><p data-note="595">Fan the Flames. Теперь имеет 10 зарядов перезарядки (ранее 5) и восстанавливает один заряд каждые 0,2 секунды (ранее каждые 0,5).</p>
+</li>
+<li><p data-note="596">Feeding Frenzy II. Приспешники, призванные поддерживаемыми умениями, наносят на 35% больше урона (ранее на 30%) и получают на 30% больше урона (ранее на 15%).</p>
+</li>
+<li><p data-note="597">Fire Penetration больше нельзя получить. Уже существующие камни заменены новым камнем поддержки Elemental Penetration†.</p>
+</li>
+<li><p data-note="598">Fist of War III. Атаки поддерживаемыми умениями получают Ancestral Boost не чаще одного раза в 10 секунд (ранее раз в 14 секунд).</p>
+</li>
+<li><p data-note="599">Fortress II. Убран штраф, из-за которого область действия поддерживаемых умений была на 20% меньше.</p>
+</li>
+<li><p data-note="600">Frenzied Riposte. Поддерживаемые умения теперь не могут накладывать ослабление Parried.</p>
+</li>
+<li><p data-note="601">Fresh Clip I переименован в Fresh Clip. Поддерживаемые умения арбалета наносят на 1% больше урона за каждый болт, заряженный за последние 8 секунд (ранее за последние 6 секунд).</p>
+</li>
+<li><p data-note="602">Fresh Clip II переименован в Quick Clip†. Поддерживаемые умения арбалета наносят на 2% больше урона за каждый болт, заряженный за последние 4 секунды (ранее на 1% больше за каждый болт за последние 8 секунд).</p>
+</li>
+<li><p data-note="603">Frostfire теперь расходует все доступные для расходования заряды заморозки на враге, давая на 25% больше урона от поджога и ещё на 25% больше за каждый израсходованный заряд заморозки.</p>
+</li>
+<li><p data-note="604">Frozen Spite теперь поддерживает любые умения, способные наносить удары по врагам (ранее только атаки).</p>
+</li>
+<li><p data-note="605">Gambleshot. Убран штраф, из-за которого поддерживаемые умения наносили снарядами на 15% меньше урона. Множитель расхода составляет 120% (ранее 100%).</p>
+</li>
+<li><p data-note="606">Garukhan's Resolve теперь относится к семейству Combo Finisher. Для применения поддерживаемых умений требуется 12 очков комбо.</p>
+</li>
+<li><p data-note="607">Haemocrystals. Поддерживаемые умения больше не расходуют кровотечение. Удар по кровоточащему врагу теперь вызывает срабатывание умения, которое создаёт кристаллы. Haemocrystals теперь считается умением осколков, и созданные при срабатывании кристаллы подчиняются правилам осколков. Базовый радиус составляет 1,5 м (ранее 1,0 м).</p>
+</li>
+<li><p data-note="608">Harmonic Remnants I. Расстояние подбора сгустков, создаваемых поддерживаемыми умениями, увеличено на 40% (ранее на 35%).</p>
+</li>
+<li><p data-note="609">Harmonic Remnants II. Расстояние подбора сгустков, создаваемых поддерживаемыми умениями, увеличено на 60% (ранее на 35%). Убран 20%-й шанс создать дополнительный сгусток.</p>
+</li>
+<li><p data-note="610">Heightened Charges. При расходовании зарядов поддерживаемым умением получаемый эффект удваивается с вероятностью 25% (ранее 20%).</p>
+</li>
+<li><p data-note="611">Holy Descent. При приземлении поддерживаемое умение создаёт освящённую землю на 8 секунд (ранее на 4).</p>
+</li>
+<li><p data-note="612">Ice Bite I теперь поддерживает умения, которые вы применяете сами или активируете срабатыванием (ранее только умения, которые вы применяли сами). Когда поддерживаемое умение замораживает врага, вы получаете 25% урона в виде дополнительного урона холодом на 6 секунд (ранее на 5). При заморозке уникального врага длительность положительного эффекта на 50% больше.</p>
+</li>
+<li><p data-note="613">Ice Bite II теперь поддерживает умения, которые вы применяете сами или активируете срабатыванием (ранее только умения, которые вы применяли сами). При заморозке уникального врага длительность положительного эффекта на 50% больше.</p>
+</li>
+<li><p data-note="614">Ignite I. Сила воспламеняемости поддерживаемых умений на 30% выше (ранее на 100%). Накладываемые ими поджоги наносят урон на 20% быстрее.</p>
+</li>
+<li><p data-note="615">Ignite II. Сила воспламеняемости поддерживаемых умений на 40% выше (ранее на 150%). Накладываемые ими поджоги наносят урон на 25% быстрее.</p>
+</li>
+<li><p data-note="616">Ignite III. Сила воспламеняемости поддерживаемых умений на 50% выше (ранее на 200%). Накладываемые ими поджоги наносят урон на 30% быстрее (ранее на 15%).</p>
+</li>
+<li><p data-note="617"><a class="ent" href="https://poe2db.tw/us/Impending_Doom" target="_blank" rel="noopener">Impending Doom</a>. Doom Blast теперь срабатывает при убийстве цели под действием проклятия от поддерживаемого умения (ранее при истечении срока действия проклятия).</p>
+</li>
+<li><p data-note="618">Incision больше нельзя получить.</p>
+</li>
+<li><p data-note="619">Inexorable Critical I больше нельзя получить.</p>
+</li>
+<li><p data-note="620">Inexorable Critical II больше нельзя получить.</p>
+</li>
+<li><p data-note="621">Infernal Legion III снова можно получить. Приспешники, призванные поддерживаемыми умениями, каждую секунду получают урон от огня в размере 20% своего максимума здоровья. Они поджигают врагов в радиусе 2 м так, как если бы нанесли базовый урон от огня в размере 15% своего максимума здоровья.</p>
+</li>
+<li><p data-note="622"><a class="ent" href="https://poe2db.tw/us/Inhibitor" target="_blank" rel="noopener">Inhibitor</a> переработан и переименован в Charge Inhibitor†. Теперь поддерживает любое умение, которое вы применяете сами или активируете срабатыванием. Поддерживаемые умения наносят больше урона, пока у вас есть заряды, и не могут расходовать заряды.</p>
+</li>
+<li><p data-note="623">Innervate. Когда поддерживаемое умение накладывает на врага шок или электризацию, вы получаете 25% урона в виде дополнительного урона молнией на 5 секунд (ранее при убийстве врага под действием шока).</p>
+</li>
+<li><p data-note="624">Jagged Ground I. Базовая длительность составляет 8 секунд (ранее 4).</p>
+</li>
+<li><p data-note="625">Jagged Ground II переименован в Faulted Ground†.</p>
+</li>
+<li><p data-note="626">Lightning Penetration больше нельзя получить. Уже существующие камни заменены новым камнем поддержки Elemental Penetration†.</p>
+</li>
+<li><p data-note="627">Long Fuse I и Long Fuse II. Убрано ограничение, по которому гранаты поддерживаемых умений могли взорваться только по истечении времени взрывателя. Теперь гранаты можно взрывать досрочно, получая бонус к урону.</p>
+</li>
+<li><p data-note="628">Mana Flare теперь поддерживает только умения, которые вы применяете сами.</p>
+</li>
+<li><p data-note="629">Mark for Death. Враги под действием метки от поддерживаемого умения получают на 30% больше разрушения брони (ранее удары по ним разрушали броню в размере 10% нанесённого ударом физического урона).</p>
+</li>
+<li><p data-note="630">Mark for Death II. Враги под действием метки от поддерживаемого умения получают на 40% больше разрушения брони (ранее удары по ним разрушали броню в размере 15% нанесённого ударом физического урона).</p>
+</li>
+<li><p data-note="631">Medved's Felling переработан. За каждые 5 единиц свирепости нужно заплатить 1% максимума здоровья. Если вы можете оплатить этот расход, поддерживаемое умение получает эффект Medved's Felling. При ударе в ближнем бою вы получаете свирепость в размере 20% её максимума, а скорость атаки увеличивается на 5% за каждые 5 единиц свирепости.</p>
+</li>
+<li><p data-note="632">Morgana's Tempest. Убран штраф, из-за которого поддерживаемые умения наносили на 35% меньше урона.</p>
+</li>
+<li><p data-note="633">Muster. Поддерживаемые приспешники-нежить наносят на 7% больше урона за каждый вид призванных возрождающихся приспешников-нежити. Ранее поддерживаемые приспешники наносили на 7% больше урона за каждый вид призванных возрождающихся приспешников.</p>
+</li>
+<li><p data-note="634">Mysticism I переработан. Пока поддерживаемое умение активно, при полном энергетическом щите вы получаете эффект Mysticism. Он даёт на 15% больше урона от чар и преобразует расход маны в расход энергетического щита.</p>
+</li>
+<li><p data-note="635">Mysticism II переработан. Пока поддерживаемое умение активно, при полном энергетическом щите вы получаете эффект Mysticism. Эффект Mysticism увеличен на 35%, пока поддерживаемое умение активно.</p>
+</li>
+<li><p data-note="636">Nova Projectiles II переименован в Projectile Burst†. Теперь добавляет 4 секунды перезарядки (ранее 8).</p>
+</li>
+<li><p data-note="637">Olroth's Conviction. Поддерживаемые умения теперь дополнительно расходуют 500 единиц рунического барьера (ранее дополнительный расход рунического барьера составлял 100% расхода здоровья и маны).</p>
+</li>
+<li><p data-note="638">Overcharge переименован в Overamplification†.</p>
+</li>
+<li><p data-note="639">Overreach больше нельзя получить.</p>
+</li>
+<li><p data-note="640">Perfection. Эффект Perfection суммируется до 3 раз (ранее до 4). За каждый уровень эффекта вы наносите на 8% больше урона (ранее на 5%).</p>
+</li>
+<li><p data-note="641">Persistent Ground I теперь является камнем поддержки 3-го ранга (ранее 2-го).</p>
+</li>
+<li><p data-note="642">Persistent Ground II теперь является камнем поддержки 5-го ранга (ранее 3-го).</p>
+</li>
+<li><p data-note="643">Persistent Ground III больше нельзя получить.</p>
+</li>
+<li><p data-note="644">Pin I переименован в Pin.</p>
+</li>
+<li><p data-note="645">Pin II больше нельзя получить.</p>
+</li>
+<li><p data-note="646">Pin III больше нельзя получить.</p>
+</li>
+<li><p data-note="647">Pinpoint Critical больше нельзя получить.</p>
+</li>
+<li><p data-note="648">Poison I, II и III больше нельзя получить.</p>
+</li>
+<li><p data-note="649">Poison Spores. На уровнях камня 1–20 взрывы пустул наносят 38–110% урона от атаки (ранее 38–119%). Перезарядка составляет 1 секунду (ранее 0,1). Также изменено то, как взрыв пустул усиливается с уровнем. Раньше с уровнем камня росло количество урона от яда, необходимое для быстрого взрыва пустулы. Из-за этого игроки могли оставлять камень на низком уровне, чтобы пустулы не взрывались слишком медленно. Такое всё ещё возможно, но эффект значительно ослаблен.</p>
+</li>
+<li><p data-note="650">Potent Exposure. Эффект восприимчивости увеличен на 30% (ранее на 20%).</p>
+</li>
+<li><p data-note="651">Practical Magic I. Сильное оглушение врага поддерживаемым умением даёт на 15% больше урона от чар на 8 секунд. Ранее бонус давал увеличение урона от чар.</p>
+</li>
+<li><p data-note="652">Practical Magic II больше нельзя получить.</p>
+</li>
+<li><p data-note="653">Practiced Combo. Удары с вероятностью 50% дают дополнительное очко комбо (ранее с вероятностью 40%).</p>
+</li>
+<li><p data-note="654">Profanity II переименован в Pervasive Profanity†.</p>
+</li>
+<li><p data-note="655">Projectile Acceleration I. Скорость снарядов поддерживаемых умений увеличена на 40% (ранее применялся множитель «на 40% больше»).</p>
+</li>
+<li><p data-note="656">Projectile Acceleration II переименован в Elusive Projectiles†. Убраны множитель, дававший на 40% больше скорости снарядов, и 40%-й шанс пронзить врага. Теперь скорость снарядов поддерживаемых умений увеличена на 40%, а их снаряды не сталкиваются с врагами в пределах 6 м.</p>
+</li>
+<li><p data-note="657">Projectile Acceleration III больше нельзя получить.</p>
+</li>
+<li><p data-note="658">Projectile Deceleration I переименован в Heavy Projectiles I†. Снаряды поддерживаемых умений также наносят на 10% больше урона.</p>
+</li>
+<li><p data-note="659">Projectile Deceleration II переименован в Heavy Projectiles II†. Снаряды поддерживаемых умений также наносят на 15% больше урона.</p>
+</li>
+<li><p data-note="660">Punch Through. Сила накладываемого эффекта Easy Target теперь составляет 15% (ранее прибавлялось 3% за каждый метр предполагаемого отбрасывания).</p>
+</li>
+<li><p data-note="661">Pursuit III. Поддерживаемые умения наносят на 35% больше урона в ближнем бою, если вы недавно нанесли врагу урон ударом снаряда атаки. Убран бонус, дававший на 30% больше урона в ближнем бою при выполнении того же условия за последние 2 секунды.</p>
+</li>
+<li><p data-note="662">Raging Cry теперь относится к семейству Enraged Warcry.</p>
+</li>
+<li><p data-note="663">Rakiata's Flow теперь поддерживает только усиленные чары или атаки (ранее любые умения, способные наносить удары).</p>
+</li>
+<li><p data-note="664">Rapid Attacks II. Скорость атак увеличена на 20% (ранее на 25%).</p>
+</li>
+<li><p data-note="665">Rapid Attacks III больше нельзя получить.</p>
+</li>
+<li><p data-note="666">Rapid Casting III переименован в Shifting Rapid Casting†.</p>
+</li>
+<li><p data-note="667">Ratha's Assault исключён из семейства Rapid Attacks. Теперь его можно использовать вместе с камнями поддержки этого семейства. Убрано увеличение скорости атаки на 10%.</p>
+</li>
+<li><p data-note="668">Rearm I теперь является камнем поддержки 1-го ранга (ранее 3-го). Помеха с шансом с переполнением 25% создаётся повторно после срабатывания (ранее с обычным шансом 20%).</p>
+</li>
+<li><p data-note="669">Rearm II. Помеха с шансом с переполнением 35% создаётся повторно после срабатывания (ранее с обычным шансом 30%).</p>
+</li>
+<li><p data-note="670">Refraction III переименован в Suppression†. Враги в области поддерживаемых знамён получают 2% восприимчивости к стихиям за каждые 1 000 вашей брони, вплоть до 50%. Раньше поддерживаемые знамёна накладывали на врагов в области ослабление Refractive Dissolution, которое давало 2% восприимчивости к стихиям за каждые 1 000 вашей брони, вплоть до 80%. Механика действует по-прежнему с более низким пределом восприимчивости к стихиям.</p>
+</li>
+<li><p data-note="671">Remnant Potency I. Эффект сгустков увеличен на 25% (ранее на 20%). Теперь является камнем поддержки 3-го ранга (ранее 2-го).</p>
+</li>
+<li><p data-note="672">Remnant Potency II переименован в Remnant Resonance†. Теперь через 5 секунд эффект сгустков увеличивается на 40% (ранее через 4 секунды на 30%). Теперь является камнем поддержки 5-го ранга (ранее 3-го).</p>
+</li>
+<li><p data-note="673">Remnant Potency III больше нельзя получить.</p>
+</li>
+<li><p data-note="674">Rending Apex больше нельзя получить.</p>
+</li>
+<li><p data-note="675">Retaliate I переработан. Поддерживаемые умения наносят на 35% больше урона от атак, пока у вас есть накопление оглушения. Раньше урон от атак рос по мере заполнения шкалы оглушения, вплоть до 40% больше.</p>
+</li>
+<li><p data-note="676">Retaliate II переработан. Поддерживаемые умения наносят на 40% больше урона от атак, пока у вас есть накопление оглушения. Раньше урон от атак рос по мере заполнения шкалы оглушения, вплоть до 40% больше.</p>
+</li>
+<li><p data-note="677">Retreat III. Поддерживаемые умения наносят на 35% больше урона снарядами, если вы недавно нанесли врагу урон ударом в ближнем бою (ранее на 30% больше при выполнении условия за последние 2 секунды).</p>
+</li>
+<li><p data-note="678">Ricochet I. Снаряды поддерживаемых умений с вероятностью 75% совершают один дополнительный отскок от препятствия (ранее с вероятностью 40%). Множитель расхода составляет 120% (ранее 100%).</p>
+</li>
+<li><p data-note="679">Ricochet II. Снаряды поддерживаемых умений с вероятностью 100% совершают один дополнительный отскок от препятствия (ранее с вероятностью 50%). Множитель расхода составляет 120% (ранее 100%).</p>
+</li>
+<li><p data-note="680">Rip. При подборе созданного таким образом сгустка скорость регенерации здоровья увеличивается на 10% на 8 секунд (ранее на 5), вплоть до увеличения на 100%.</p>
+</li>
+<li><p data-note="681">Rising Tempest. В описании теперь указано, что поддерживаемое умение наносит на 12% больше урона от стихий за каждую стихию, умение которой вы применили за последние 8 секунд. Раньше в описании говорилось о 12% больше урона за каждую стихию, умение которой вы применяли недавно. Интервал увеличен вдвое. Остальная механика действует по-прежнему.</p>
+</li>
+<li><p data-note="682">Searing Flame I. Поддерживаемые умения наносят на 10% меньше урона ударами (ранее на 25%), а сила накладываемых поджогов на 50% выше (ранее на 75%).</p>
+</li>
+<li><p data-note="683">Searing Flame II. Поддерживаемые умения наносят на 20% меньше урона ударами (ранее на 30%), а сила накладываемых поджогов на 75% выше (ранее на 100%).</p>
+</li>
+<li><p data-note="684">Second Wind I, II и III. В описании теперь указано, что камни поддерживают немгновенные умения, которые вы применяете сами. Раньше перечислялось, что они не поддерживают метаумения, мгновенные, срабатывающие умения и умения приспешников. Изменился только текст описания.</p>
+</li>
+<li><p data-note="685">Selfless Remnants теперь является камнем поддержки 5-го ранга (ранее 2-го).</p>
+</li>
+<li><p data-note="686">Spectral Volley. Убран штраф, из-за которого поддерживаемые умения наносили на 60% меньше урона, если их выпускал не призрачный снаряд. Когда поддерживаемые умения выпускает призрачный снаряд, эти умения теперь наносят на 20% меньше урона (ранее на 20% больше).</p>
+</li>
+<li><p data-note="687">Splinter Totem I. Убраны штрафы, из-за которых за каждое разделение у созданных поддерживаемым умением тотемов скорость умений была на 10% ниже, а максимум здоровья — на 20% меньше.</p>
+</li>
+<li><p data-note="688">Splinter Totem II. Убраны штрафы, из-за которых за каждое разделение у созданных поддерживаемым умением тотемов скорость умений была на 7% ниже, а максимум здоровья — на 15% меньше.</p>
+</li>
+<li><p data-note="689">Skittering Stone I. Приспешники Skittering Stone теперь существуют 20 секунд (ранее 10). Каждая земляная конструкция, созданная поддерживаемым умением, теперь вызывает срабатывание Skittering Stone при разрушении (ранее после убийства 5 врагов). Улучшено поведение приспешников. Теперь они надёжнее выбирают врагов целью.</p>
+</li>
+<li><p data-note="690">Skittering Stone II. Каждая земляная конструкция, созданная поддерживаемым умением, теперь вызывает срабатывание Skittering Stone при разрушении (ранее после убийства 5 врагов). Теперь создаётся один Skittering Stone (ранее два). Приспешники также надёжнее выбирают врагов целью.</p>
+</li>
+<li><p data-note="691">Stoicism I. Урон на 4% больше за каждую секунду (ранее на 1%).</p>
+</li>
+<li><p data-note="692">Stoicism II. Урон на 5% больше за каждую секунду (ранее на 2%).</p>
+</li>
+<li><p data-note="693">Stormfire. Когда поддерживаемое умение накладывает на цель шок, действующий на неё поджог дополнительно наносит урон молнией в размере 25% своего урона от огня (ранее 20%).</p>
+</li>
+<li><p data-note="694">Streamlined Rounds. Урон на 50% меньше (ранее на 60%), скорость перезарядки на 30% ниже (ранее на 50%).</p>
+</li>
+<li><p data-note="695">Stun III переименован в Relentless Stun†.</p>
+</li>
+<li><p data-note="696">Styrn's Mountain. При использовании поддерживаемого умения ваш порог сильного оглушения на 25% выше (ранее на 50%).</p>
+</li>
+<li><p data-note="697">Supercritical. Бонус к критическому урону поддерживаемых умений увеличен на 75% (ранее на 100%).</p>
+</li>
+<li><p data-note="698">Swift Affliction I и Swift Affliction II в дополнение к прежним эффектам дают на 30% больше силы наносящих урон состояний.</p>
+</li>
+<li><p data-note="699">Swift Affliction III переименован в Sudden Affliction†.</p>
+</li>
+<li><p data-note="700">Tasalio's Rhythm. За каждое наложение эффекта Tasalio's Rhythm поддерживаемое умение наносит на 15% больше урона (ранее на 10%), а окно Perfect Timing сокращается на 50% (ранее на 30%). Теперь эффект суммируется до 3 раз (ранее до 5).</p>
+</li>
+<li><p data-note="701">Thrill of the Kill переименован в Thrill of the Kill I. Теперь вы получаете 25% урона в виде дополнительного урона молнией (ранее эффект применялся только к атакам).</p>
+</li>
+<li><p data-note="702">Thrill of the Kill II. Теперь вы получаете 25% урона в виде дополнительного урона молнией (ранее эффект применялся только к атакам).</p>
+</li>
+<li><p data-note="703">Tireless теперь поддерживает умения, которые усиливают определённое число применений других умений (ранее только боевые кличи).</p>
+</li>
+<li><p data-note="704">Uhtred's Constellation больше не может поддерживать камни со срабатыванием. Множитель расхода составляет 150% (ранее 100%).</p>
+</li>
+<li><p data-note="705">Uhtred's Rite. Поддерживаемые умения наносят на 20% больше урона, если вы использовали флакон здоровья за последние 8 секунд. Эффективность расхода маны увеличена на 20%, если вы использовали флакон маны за последние 8 секунд. Ранее каждый эффект действовал, пока действовал соответствующий флакон.</p>
+</li>
+<li><p data-note="706">Upheaval II переименован в Earthshaking Upheaval†.</p>
+</li>
+<li><p data-note="707">Upwelling I и Upwelling II больше нельзя получить.</p>
+</li>
+<li><p data-note="708">Urgent Totems III больше нельзя получить.</p>
+</li>
+<li><p data-note="709">Uul-Netol's Embrace теперь разрушает броню в размере 5% урона хаосом от поддерживаемого умения (ранее 20%).</p>
+</li>
+<li><p data-note="710">Vanguard I. Эффект теперь растёт с уровнем основного камня. При оглушении врага вы получаете 5–100 обороны (ранее 2 за каждые 10 силы). При сильном оглушении вы получаете 15–300 обороны (ранее 4 за каждые 10 силы).</p>
+</li>
+<li><p data-note="711">Vanguard II. Эффект теперь растёт с уровнем основного камня. При оглушении врага вы получаете 5–100 обороны (ранее 2 за каждые 10 силы). При сильном оглушении вы получаете 15–400 обороны (ранее 6 за каждые 10 силы).</p>
+</li>
+<li><p data-note="712">Volatility больше нельзя получить. Уже существующие экземпляры будут удалены при входе в игру.</p>
+</li>
+<li><p data-note="713">Volcanic Eruption. Урон от атаки срабатывающего умения теперь растёт с уровнем поддерживаемого умения и на 20-м уровне составляет 20–62% урона оружия (ранее 20% урона обычной атаки независимо от уровня).</p>
+</li>
+<li><p data-note="714">Volt. Теперь вы получаете 4 заряда Volt за каждый пройденный метр, вплоть до 40 (ранее 2 за метр, вплоть до 30). Каждые 40 зарядов Volt дают один дополнительный переход по цепи.</p>
+</li>
+<li><p data-note="715">Vorana's Siege. Удары по изолированным целям наносят на 25% больше урона (ранее на 20%).</p>
+</li>
+<li><p data-note="716">Wardbound Minions. Убран тег Repeatable, добавлен тег Cold.</p>
+</li>
+<li><p data-note="717">Window of Opportunity II. При отпускании в окно Perfect Timing умение наносит на 45% больше урона (ранее на 35%). Убран эффект, который на 8 секунд давал показатель отклонения в размере 15% уклонения.</p>
+</li>
+<li><p data-note="718">Withering Touch. Убран штраф, из-за которого поддерживаемые умения наносили на 25% меньше урона.</p>
+</li>
+<li><p data-note="719">Xibaqua's Rending. Взрыв наносит базовый урон от огня в размере 10% максимума здоровья трупа (ранее 6%). Радиус взрыва составляет 2 м (ранее 1,5 м).</p>
+</li>
+</ul>
+<h2 id="s12" data-note="720">Изменения уникальных предметов</h2>
+<ul>
+<li><p data-note="721">Усилены базовые типы Runemastered у Ab Aeterno, Solus Ipse и Sine Aequo.</p>
+</li>
+<li><p data-note="722">Уникальные сапоги Ab Aeterno теперь увеличивают скорость передвижения на 30% (ранее на 15–30%). Значение на существующих экземплярах можно обновить с помощью Divine Orb.</p>
+</li>
+<li><p data-note="723">Уникальный шлем Alpha’s Howl теперь также даёт умение Werewolf Pack†. При активации оно призывает стаю спутников-оборотней. Погибая, оборотни взрываются, нанося урон от холода. Их может усилить Lunar Blessing. У шлема появилось уникальное свойство Pack Leader†. Бонус к духу теперь составляет +60 (ранее +100). На существующем шлеме Divine Orb может обновить бонус к духу до меньшего значения. Остальные изменения действуют на новые экземпляры.</p>
+</li>
+<li><p data-note="724">Уникальные перчатки Atziri’s Acuity больше не могут получить свойство мутации, дававшее шанс вызвать кровотечение при попадании. Новое свойство увеличивает силу накладываемого вами кровотечения на 30–50%.</p>
+</li>
+<li><p data-note="725">Уникальные сапоги Birth of Fury теперь дают умение Flamewalker† вместо создания горящей земли при передвижении. Пока умение активно, вы идёте под покровительством Ngamahu, оставляя горящую землю с каждым шагом. Поджог от этого умения может распространяться. Сапоги также дают +40–60 к броне, позволяют 25% брони действовать против урона от огня и дают иммунитет к воспламенению. Изменения действуют на новые экземпляры.</p>
+</li>
+<li><p data-note="726">Уникальное кольцо Blackflame теперь позволяет накладываемому вами эффекту Withered также увеличивать урон от огня, получаемый врагами от ударов (ранее увеличивал весь получаемый урон от огня).</p>
+</li>
+<li><p data-note="727">Уникальный шлем Blood Price переработан. Теперь он увеличивает броню на 80–100% и даёт +180–220 к максимуму здоровья. У врагов в области вашего присутствия резервируется как минимум 10% здоровья. Ваши атаки наносят дополнительный физический урон в размере 25–33% от их затрат здоровья. Шлем даёт Blood Magic. Изменения действуют на новые экземпляры.</p>
+</li>
+<li><p data-note="728">Уникальные перчатки Candlemaker теперь увеличивают урон от огня на 30–50% (ранее на 20–40%) и дают умение Candleflame†. Умение выпускает из рук поток пламени, поджигающий врагов перед вами. Чем дольше вы поддерживаете умение, тем сильнее пламя. Если доступна Fire <a class="ent" href="https://poe2db.tw/us/Infusion" target="_blank" rel="noopener">Infusion</a>, умение расходует её, значительно увеличивая область действия и накладывая Exposure. Значение урона от огня на существующих экземплярах можно обновить с помощью Divine Orb.</p>
+</li>
+<li><p data-note="729">Уникальный шлем Corona of the Red Sun больше не даёт меткость. Теперь он увеличивает броню на 40–60%, похищает в виде здоровья 5–15% физического урона от атак по подожжённым врагам и позволяет похищать здоровье как за счёт урона от огня, так и за счёт физического урона. Изменения действуют на новые экземпляры.</p>
+</li>
+<li><p data-note="730">Уникальный пояс Coward’s Legacy теперь увеличивает скорость передвижения на 5% и накладывает на вас Despair. Вы всегда считаетесь имеющим мало здоровья (ранее только при здоровье не выше 75% от максимума). Изменения действуют на новые экземпляры.</p>
+</li>
+<li><p data-note="731">Уникальные перчатки Doedre’s Tenure теперь дают +0,1 к итоговому времени сотворения чар (ранее уменьшали скорость сотворения чар на 15–25%). Изменение действует на новые экземпляры.</p>
+</li>
+<li><p data-note="732">Уникальная нательная броня Edyrn’s Tusks больше не даёт 50% шанс вызвать кровотечение при попадании. Изменение действует на новые экземпляры.</p>
+</li>
+<li><p data-note="733">Уникальные перчатки Empire’s Grasp больше не увеличивают глобальный физический урон на 10–20%. Отбрасывание врага с полностью разрушенной бронёй теперь накладывает Riven Armour. Изменение действует на новые экземпляры.</p>
+</li>
+<li><p data-note="734">Уникальный шлем Ezomyte Peak теперь даёт +100–160 к порогу оглушения и увеличивает область действия на 15–25% (ранее на 10–20%). Значение области действия на существующих экземплярах можно обновить с помощью Divine Orb.</p>
+</li>
+<li><p data-note="735">Уникальная нательная броня Foxshade теперь увеличивает скорость передвижения при полном здоровье на 20% (ранее на 10%) и даёт +80–120 к уклонению (ранее +50–70). Значения на существующих экземплярах можно обновить с помощью Divine Orb.</p>
+</li>
+<li><p data-note="736">Уникальная нательная броня Gloomform теперь увеличивает уклонение и энергетический щит на 100–150% (ранее увеличивала только уклонение на 100–150%). Это изменение распространяется на существующие экземпляры. Броня также удваивает уклонение во время спринта и даёт умение <a class="ent" href="https://poe2db.tw/us/Shadow" target="_blank" rel="noopener">Shadow</a> Mirage†. Пока умение активно, каждый кувырок создаёт недолговечную тень с 1 ед. здоровья. Если тень уничтожит удар врага, она взорвётся. Получение удара во время спринта вызывает такой же взрыв.</p>
+</li>
+<li><p data-note="737">Уникальный пояс Headhunter на базе Heavy Belt теперь даёт +10–20 к силе (ранее +20–40) и +10–20 к ловкости (ранее +20–40). Применение Divine Orb к существующему экземпляру может ухудшить значения. При осквернении Headhunter теперь может получить особые чары осквернения, заменяющие одно конкретное похищаемое свойство другим.</p>
+</li>
+<li><p data-note="738">Уникальное кольцо Icefang Orbit теперь увеличивает силу накладываемого вами отравления на 25–35% вместо 10–20% шанса отравить при попадании. Значение силы отравления на существующих экземплярах можно обновить с помощью Divine Orb.</p>
+</li>
+<li><p data-note="739">Уникальные перчатки Idle Hands теперь увеличивают скорость умений при полной мане на 12% вместо увеличения скорости атаки при полной мане на 25%. Они также дают умение Idle Hands†. Пока оно активно, ваши руки действуют самостоятельно, периодически создавая вашу копию, которая выбирает и применяет одни из ваших чар из первого подходящего набора оружия. За каждые отдельные чары, применённое копией, вы получаете один заряд эффекта, увеличивающего скорость умений. Копия может применять только доступные вам наносящие урон чары без поддержания, положительного эффекта и перезарядки.</p>
+</li>
+<li><p data-note="740">Уникальные сапоги The Infinite Pursuit теперь увеличивают шанс критического удара опасных объектов на 10–20% и их множитель критического удара на 50%, а также дают умение Bone Spear Array†. Топните, чтобы впереди из земли поднялись костяные копья. Они сохраняются некоторое время и при контакте с врагом взрываются, нанося урон, калеча и пронзая. Сапоги больше не повышают шанс получить состояние при попадании по вам и не дают 25% увеличения скорости передвижения под действием состояния. Вместо этого они увеличивают скорость передвижения на 15% (ранее на 10%). Значение скорости передвижения на существующих экземплярах можно обновить с помощью Divine Orb.</p>
+</li>
+<li><p data-note="741">Уникальный шлем Keeper of the Arc больше не чередует каждые 5 секунд эффекты, при которых вы получали на 40% меньше урона от ударов или на 40% меньше урона. Теперь он даёт Runic Flux†, с которым вы получаете на 40% меньше урона от ударов. Этот бонус постепенно снижается до 10%, затем снова повышается до 40%. Вы также получаете на 10% меньше постепенного урона. Этот бонус за 10 секунд повышается до 40%, а затем снова снижается.</p>
+</li>
+<li><p data-note="742">Базовый тип уникальных перчаток Killjoy изменён на Strapped Wraps†. Теперь для них требуется 45-й уровень (ранее 16-й), и они восстанавливают 25–35 здоровья за каждого убитого врага. Эти изменения действуют на новые экземпляры. Увеличение уклонения и энергетического щита теперь составляет 70–100% (ранее 30–60%), а прибавка к максимуму здоровья составляет +60–90 (ранее +30–50). Эти значения на существующих экземплярах можно обновить с помощью Divine Orb.</p>
+</li>
+<li><p data-note="743">Уникальная нательная броня Kingsguard переработана и переименована в Biting Gale†. Теперь она увеличивает броню на 70–100%, даёт +60–80 к максимуму здоровья и +10–15% ко всем сопротивлениям стихиям. Пока у вас есть заряд выносливости, все получаемые удары отклоняются. Количество урона, предотвращаемого отклонением, уменьшено на 10%. Получив урон от отклонённого удара, вы теряете 1 заряд выносливости.</p>
+</li>
+<li><p data-note="744">Уникальные сапоги The Knight-errant больше не дают Iron Reflexes. Теперь вы получаете 1 ед. Valour† за каждый метр передвижения. Valour заменяет свирепость. За каждую единицу у вас на 1% больше брони и уклонения, вплоть до 40% больше. Каждые 5 секунд также чередуются следующие эффекты.</p>
+</li>
+<li><p data-note="745">Броня увеличена на 100%.</p>
+</li>
+<li><p data-note="746">Уклонение увеличено на 100%.</p>
+</li>
+<li><p data-note="747">+30–50 к порогу оглушения и порогу состояний.</p>
+</li>
+<li><p data-note="748">Одновременно может действовать только один эффект уникального флакона Melting Maelstrom (ранее ограничений не было).</p>
+</li>
+<li><p data-note="749">Уникальный шлем Myris Uxor теперь даёт положительный эффект Executioner†, который увеличивает порог добивания на 100% и повышает урон по врагам с малым количеством здоровья. Сам шлем больше не увеличивает порог добивания на 100%. Изменение действует на новые экземпляры.</p>
+</li>
+<li><p data-note="750">Уникальные перчатки Nightscale теперь увеличивают шанс критического удара на 30–40% (ранее на 30–50%). Если очень хочется, можно обновить значение на существующих экземплярах с помощью Divine Orb.</p>
+</li>
+<li><p data-note="751">Уникальные сапоги Obern’s Bastion теперь также дают умение Bastion of Light†. Пока вы стоите на месте, умение набирает заряд. При полном заряде под вами возникает освящённая земля, а положительный эффект Bastion of Light† даёт регенерацию здоровья, скорость передвижения, иммунитет к стихийным состояниям и лёгкому оглушению.</p>
+</li>
+<li><p data-note="752">Уникальное копьё The Ordained теперь даёт +3–7% к базовому шансу критического удара (ранее +5–8%).</p>
+</li>
+<li><p data-note="753">Уникальная нательная броня Quatl’s Molt теперь даёт умение Venomous Serpent Lord†. Пока умение активно, вы накапливаете яд во время спринта. В конце спринта умение высвобождает накопленный яд, нанося урон ближайшим врагам и накладывая Corrupted Poison. Броня также даёт +17–31% к сопротивлению хаосу (ранее +17–31%). На существующем экземпляре Divine Orb может дать более высокое значение сопротивления хаосу. Новое умение доступно на новых экземплярах.</p>
+</li>
+<li><p data-note="754">Описание уникального посоха The Raven’s Flock теперь указывает, сколько воронов может присоединиться к стае.</p>
+</li>
+<li><p data-note="755">Уникальный арбалет Redemption теперь даёт 1 заряд Demolition Rhythm за каждое 1–2 применения умений гранат (ранее за каждые 2–3 применения). Значение на существующих экземплярах можно обновить с помощью Divine Orb.</p>
+</li>
+<li><p data-note="756">Уникальный жезл Runeseeker’s Call теперь увеличивает эффект вставленных рун на 100% (ранее на 200%).</p>
+</li>
+<li><p data-note="757">Уникальное кольцо Seed of Cataclysm теперь увеличивает шанс критического удара чарами на 25–40% (ранее на 30–50%). Значение на существующих экземплярах можно обновить с помощью Divine Orb.</p>
+</li>
+<li><p data-note="758">Уникальный боевой посох The Sentry больше не даёт меткость. За каждый наложенный вами недавно поджог ваш урон от поджога наносится на 10% быстрее, вплоть до 200%. Эти изменения действуют на новые экземпляры. Посох также даёт +20–30% к сопротивлению огню (ранее 20%). Это значение на существующих экземплярах можно обновить с помощью Divine Orb.</p>
+</li>
+<li><p data-note="759">Уникальное кольцо The Taming больше не позволяет умениям ветра, которые могут усиливаться от стихийных эффектов земли, считаться одновременно усиленными горящей, шокирующей и охлаждающей землёй. Теперь для каждого эффекта есть отдельный шанс.</p>
+</li>
+<li><p data-note="760">25–50% шанс считаться усиленным горящей землёй.</p>
+</li>
+<li><p data-note="761">25–50% шанс считаться усиленным шокирующей землёй.</p>
+</li>
+<li><p data-note="762">25–50% шанс считаться усиленным охлаждающей землёй.</p>
+</li>
+<li><p data-note="763">Уникальное копьё Tangletongue теперь даёт +4–6% к шансу критического удара (ранее +5–8%).</p>
+</li>
+<li><p data-note="764">Уникальные сапоги Thunderstep переработаны и снова доступны. Они увеличивают уклонение на 80–100% и скорость передвижения на 15–25%, дают +10–15 к ловкости, +30–50% к сопротивлению молнии и умение Thunder Impact†. Умение срабатывает при приземлении после применения умения прыжка, ударяет по земле, наносит урон атаки без учёта экипированного оружия и оставляет в области шокирующую землю. Изменения действуют на новые экземпляры.</p>
+</li>
+<li><p data-note="765">Уникальная булава Tidebreaker теперь увеличивает физический урон на 140–180% (ранее на 120–150%). Значение на существующих экземплярах можно обновить с помощью Divine Orb. Булава также даёт умение Falling Anchor†. После тяжёлого оглушения редкого или уникального врага Sea King† посылает вам на помощь огромный якорь. Спустя короткое время якорь падает на цель и врезается в землю, нанося огромный урон и сокрушая врагов.</p>
+</li>
+<li><p data-note="766">Префикс Desecration уникального посоха The Unborn Lich теперь увеличивает накопление пригвождения на 40–50% (ранее давал 20–30% шанс вызвать кровотечение при попадании).</p>
+</li>
+<li><p data-note="767">Уникальное кольцо Venopuncture теперь заставляет истекающих кровью врагов, которых вы убиваете ударом, раскалываться. Ранее оно давало 10–20% шанс вызвать кровотечение при попадании. Изменение действует на новые экземпляры.</p>
+</li>
+</ul>
+<h2 id="s13" data-note="768">Изменения предметов</h2>
+<ul>
+<li><p data-note="769">Celestial Alloy на боевом оружии теперь увеличивает шанс критического удара на 5–8% (ранее увеличивал скорость атаки на 5–8%).</p>
+</li>
+<li><p data-note="770">Swift Alloy на поясе больше не даёт флаконам 0,75–1 заряда в секунду.</p>
+</li>
+<li><p data-note="771">Chilling Flux, Blazing Flux, Crackling Flux и Void Flux теперь преобразуют по одному случайному свойству в свойство соответствующего типа. Получить таким способом несколько свойств одного типа больше нельзя.</p>
+</li>
+<li><p data-note="772">Fracturing Orb теперь можно применить только к редкому предмету с как минимум 4 свойствами, которые можно расколоть (ранее требовалось 4 свойства любого вида).</p>
+</li>
+<li><p data-note="773">В описании свойств Desecration теперь указано, что их нельзя расколоть.</p>
+</li>
+<li><p data-note="774">Руны, созданные при помощи Aldur’s Legacy, больше нельзя вставить в одноимённый уникальный предмет, из которого их получают.</p>
+</li>
+<li><p data-note="775">В Aldur’s Legacy добавлено 7 новых рун.</p>
+</li>
+<li><p data-note="776">Legacy of Bristleboar больше не даёт 10 ед. свирепости при получении критического удара. Каждая единица свирепости теперь также даёт регенерацию 1 ед. здоровья в секунду.</p>
+</li>
+<li><p data-note="777">С Legacy of the Unleashed, пока энергетический щит ниже половины, 20% получаемого урона от ударов игнорирует энергетический щит (ранее 25%).</p>
+</li>
+<li><p data-note="778">Legacy of Wanderlust теперь уменьшает силу замедления от действующих на вас отрицательных эффектов на 66% (ранее замедление не влияло на вашу скорость).</p>
+</li>
+<li><p data-note="779">Legacy of Hoghunt теперь даёт +3% к шансу критического удара (ранее +5%).</p>
+</li>
+<li><p data-note="780">Legacy of Runeseeker’s Call теперь увеличивает эффект вставленных в жезл рун на 65% (ранее на 75%).</p>
+</li>
+<li><p data-note="781">Руна Legacy of Kingsguard отключена. Существующие экземпляры по-прежнему действуют.</p>
+</li>
+<li><p data-note="782">Legacy of the Smiling Knight теперь с вероятностью 50% усугубляет кровотечение при критическом ударе (ранее 100%). Свойство связи теперь увеличивает шанс критического удара на 15% (ранее на 20%).</p>
+</li>
+<li><p data-note="783">Legacy of Edyrn’s Tusks теперь даёт +120–160 к физическому урону шипами. Убраны 50% шанс вызвать кровотечение при попадании и уменьшение силы получаемого замедления на 50%.</p>
+</li>
+<li><p data-note="784">Legacy of the Blood Thorn теперь добавляет 10–17 физического урона (ранее 4–8). Удары больше не вызывают кровотечение. Свойство связи теперь даёт +5% к шансу критического удара шипами (ранее увеличивало силу накладываемого вами кровотечения на 10%).</p>
+</li>
+<li><p data-note="785">Legacy of a Worthy Foe переименована в Legacy of Eyes of the Runefather†.</p>
+</li>
+<li><p data-note="786">Свойство связи Legacy of Spiteful Floret теперь даёт +10 к силе (ранее давало атакам 20% шанс вызвать кровотечение).</p>
+</li>
+<li><p data-note="787">Rune of Acrobatics переименована в Rune of Liberation†. При установке в оружие теперь даёт +1 ячейку для оберега.</p>
+</li>
+<li><p data-note="788">В описаниях Omen of Sinistral Crystallisation и Omen of Dextral Crystallisation теперь указано, что они действуют и на сплавы. Изменился только текст.</p>
+</li>
+<li><p data-note="789">Body Rune в боевом оружии теперь похищает 5/6/7/8% физического урона в виде здоровья (ранее 3/4/5/6%). В жезле или посохе она даёт +30/45/60/75 к максимуму энергетического щита (ранее +30/40/50/60), а в броне даёт +30/60/75/90 к максимуму здоровья (ранее +30/45/60/75).</p>
+</li>
+<li><p data-note="790">Desert Rune в жезле или посохе теперь даёт 12/14/16/18% урона в виде дополнительного урона от огня (ранее 6/8/10/12%).</p>
+</li>
+<li><p data-note="791">Glacial Rune в жезле или посохе теперь даёт 12/14/16/18% урона в виде дополнительного урона от холода (ранее 6/8/10/12%).</p>
+</li>
+<li><p data-note="792">Iron Rune в жезле или посохе теперь увеличивает урон чар на 25/40/50/60% (ранее на 20/25/30/35%).</p>
+</li>
+<li><p data-note="793">Свойство связи Iron Rune в жезле или посохе теперь увеличивает накопление обездвиживания на 15% (ранее критические удары чарами разрушали броню в размере 12% от нанесённого физического урона).</p>
+</li>
+<li><p data-note="794">Mind Rune в боевом оружии теперь похищает 5/6/7/8% физического урона в виде маны (ранее 2/3/4/5%).</p>
+</li>
+<li><p data-note="795">Stone Rune в броне теперь даёт +50/80/110/140 к порогу оглушения и порогу состояний (ранее +50/75/100/125 только к порогу оглушения).</p>
+</li>
+<li><p data-note="796">Storm Rune в жезле или посохе теперь даёт 12/14/16/18% урона в виде дополнительного урона от молнии (ранее 6/8/10/12%).</p>
+</li>
+<li><p data-note="797">Saqawal’s Rune of the Sky в жезле или посохе теперь даёт 7% урона в виде дополнительного урона каждой стихией (ранее 5%).</p>
+</li>
+<li><p data-note="798">Vision Rune больше нельзя получить.</p>
+</li>
+<li><p data-note="799">Fox Idol в нательной броне больше не даёт эффекта своего свойства связи.</p>
+</li>
+<li><p data-note="800">Щиты теперь разделены на три класса: Tower Shield, Crest Shield и Round Shield. Все три класса, а также Buckler, по-прежнему считаются щитами. Существующие предметы перенесены в соответствующие новые классы.</p>
+</li>
+<li><p data-note="801">Щиты класса Round Shield теперь дают <a class="ent" href="https://poe2db.tw/us/Parry" target="_blank" rel="noopener">Parry</a> вместо Raise Shield.</p>
+</li>
+<li><p data-note="802">Изменены скорость атаки, шанс критического удара и базовый урон многих видов боевого оружия. Ниже перечислены изменения скорости атаки и шанса критического удара. Изменений базового урона слишком много, чтобы перечислить их все. Базовый урон изменился у всех видов оружия, чью скорость атаки скорректировали.</p>
+</li>
+<li><p data-note="803">Двуручное боевое оружие теперь наносит примерно в 1,3 раза больше урона, чем одноручное (ранее в 1,4 раза). Изменение касается боевых посохов, двуручных булав и арбалетов.</p>
+</li>
+<li><p data-note="804">Значения явных свойств двуручного оружия, добавляющих физический урон или урон от стихий, также уменьшены примерно на 9%.</p>
+</li>
+<li><p data-note="805">Winged Spear, Runeforged Winged Spear и Soaring Spear теперь совершают 1,6 атаки в секунду (ранее 1,7).</p>
+</li>
+<li><p data-note="806">War Spear, Runeforged War Spear, Swift Spear, Flying Spear и Crossblade Spear теперь совершают 1,55 атаки в секунду (ранее 1,6).</p>
+</li>
+<li><p data-note="807">Seaglass Spear и Akoyan Spear теперь совершают 1,55 атаки в секунду (ранее 1,6), а их базовый шанс критического удара составляет 7,5% (ранее 7%).</p>
+</li>
+<li><p data-note="808">Construct Hammer, Structured Hammer и Fortified Hammer теперь совершают 1,3 атаки в секунду (ранее 1,4).</p>
+</li>
+<li><p data-note="809">Plated Mace, Marching Mace, Runeforged Marching Mace и Crown Mace теперь совершают 1,35 атаки в секунду (ранее 1,4).</p>
+</li>
+<li><p data-note="810">Morning Star и Runeforged Morning Star теперь совершают 1,35 атаки в секунду (ранее 1,45).</p>
+</li>
+<li><p data-note="811">Warpick, Runeforged Warpick, Battle Pick и Strife Pick теперь совершают 1,4 атаки в секунду (ранее 1,45).</p>
+</li>
+<li><p data-note="812">Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Bandit Mace, Molten Hammer, Marauding Mace и Akoyan Club теперь совершают 1,4 атаки в секунду (ранее 1,45).</p>
+</li>
+<li><p data-note="813">Runeforged Spiked Club теперь совершает 1,4 атаки в секунду (ранее 1,5).</p>
+</li>
+<li><p data-note="814">Slim Mace, Runeforged Slim Mace, Flared Mace и Flanged Mace теперь совершают 1,45 атаки в секунду (ранее 1,55).</p>
+</li>
+<li><p data-note="815">Felled Greatclub, Runeforged Felled Greatclub и Runemastered Felled Greatclub теперь совершают 1,2 атаки в секунду (ранее 1,1).</p>
+</li>
+<li><p data-note="816">Studded Greatclub, Runeforged Studded Greatclub и Runemastered Studded Greatclub теперь совершают 1,15 атаки в секунду (ранее 1,1).</p>
+</li>
+<li><p data-note="817">Forge Maul, Runeforged Forge Maul, Blacksmith Maul и Anvil Maul† теперь совершают 1,1 атаки в секунду (ранее 1,05).</p>
+</li>
+<li><p data-note="818">Oak Greathammer, Runeforged Oak Greathammer, Runemastered Oak Greathammer и Ironwood Greathammer теперь совершают 1,05 атаки в секунду (ранее 1).</p>
+</li>
+<li><p data-note="819">Giant Maul теперь совершает 1 атаку в секунду (ранее 1,1).</p>
+</li>
+<li><p data-note="820">Hefty Quarterstaff и Skullcrusher Quarterstaff теперь совершают 1,25 атаки в секунду (ранее 1,3).</p>
+</li>
+<li><p data-note="821">Barrier Quarterstaff, Guardian Quarterstaff и Aegis Quarterstaff теперь совершают 1,3 атаки в секунду (ранее 1,4).</p>
+</li>
+<li><p data-note="822">Barbarous Quarterstaff теперь совершает 1,3 атаки в секунду (ранее 1,4), а его базовый шанс критического удара составляет 13% (ранее 12%).</p>
+</li>
+<li><p data-note="823">Long Quarterstaff, Crackling Quarterstaff, Steelpoint Quarterstaff, Slicing Quarterstaff, Arcing Quarterstaff, Bladed Quarterstaff, Striking Quarterstaff, Bolting Quarterstaff, Razor Quarterstaff и Runeforged Long Quarterstaff теперь совершают 1,35 атаки в секунду (ранее 1,4).</p>
+</li>
+<li><p data-note="824">Crescent Quarterstaff, Smooth Quarterstaff, Waxing Quarterstaff, Lunar Quarterstaff, Dreaming Quarterstaff и Runeforged Crescent Quarterstaff теперь совершают 1,4 атаки в секунду (ранее 1,5).</p>
+</li>
+<li><p data-note="825">Sinister Quarterstaff теперь совершает 1,3 атаки в секунду (ранее 1,4), а его базовый шанс критического удара составляет 13% (ранее 12%).</p>
+</li>
+<li><p data-note="826">Gothic Quarterstaff теперь совершает 1,3 атаки в секунду (ранее 1,4), а его базовый шанс критического удара составляет 13% (ранее 12%).</p>
+</li>
+<li><p data-note="827">Базовый шанс критического удара Runeforged Gothic Quarterstaff теперь составляет 13% (ранее 12%).</p>
+</li>
+<li><p data-note="828">Собственное свойство Dyad Crossbow, Twin Crossbow и Gemini Crossbow теперь позволяет умениям дождя выпускать 1 дополнительный снаряд (ранее добавляло 1 болт при перезарядке). Изменение действует на новые экземпляры.</p>
+</li>
+<li><p data-note="829">У Construct Crossbow, Bleak Crossbow и Desolate Crossbow теперь есть собственное свойство, добавляющее 1 болт при перезарядке. Изменение действует на новые экземпляры.</p>
+</li>
+<li><p data-note="830">Собственное свойство Piercing Crossbow и Elegant Crossbow теперь позволяет болтам пронзать 1 дополнительную цель (ранее давало 20–30% шанс пронзить врага). Изменение действует на новые экземпляры.</p>
+</li>
+<li><p data-note="831">Собственное свойство Blackfire Crossbow теперь увеличивает силу поджога на 30–40%. Само оружие теперь наносит 6–36 урона от огня. Изменения действуют на новые экземпляры.</p>
+</li>
+<li><p data-note="832">У Trarthan Cannon теперь также есть собственное свойство, увеличивающее скорость восстановления умений гранат на 15–25%. Изменение действует на новые экземпляры.</p>
+</li>
+<li><p data-note="833">Alloy Crossbow теперь совершает 1,65 атаки в секунду (ранее 1,7).</p>
+</li>
+<li><p data-note="834">Blackfire Crossbow теперь совершает 1,5 атаки в секунду (ранее 1,6).</p>
+</li>
+<li><p data-note="835">Bleak Crossbow теперь совершает 1,55 атаки в секунду (ранее 1,6) и перезаряжается за 1,00 секунды (ранее 0,8 секунды).</p>
+</li>
+<li><p data-note="836">Bombard Crossbow теперь совершает 1,55 атаки в секунду (ранее 1,65).</p>
+</li>
+<li><p data-note="837">Cannonade Crossbow теперь совершает 1,55 атаки в секунду (ранее 1,65).</p>
+</li>
+<li><p data-note="838">Construct Crossbow теперь совершает 1,55 атаки в секунду (ранее 1,6).</p>
+</li>
+<li><p data-note="839">Dyad Crossbow теперь совершает 1,55 атаки в секунду (ранее 1,6) и перезаряжается за 0,8 секунды (ранее 1,1 секунды).</p>
+</li>
+<li><p data-note="840">Desolate Crossbow теперь совершает 1,55 атаки в секунду (ранее 1,6) и перезаряжается за 1,00 секунды (ранее 0,8 секунды).</p>
+</li>
+<li><p data-note="841">Elegant Crossbow теперь совершает 1,55 атаки в секунду (ранее 1,65), а его шанс критического удара составляет 8,5% (ранее 5%).</p>
+</li>
+<li><p data-note="842">Engraved Crossbow теперь перезаряжается за 0,6 секунды (ранее 0,8 секунды).</p>
+</li>
+<li><p data-note="843">Gemini Crossbow теперь совершает 1,55 атаки в секунду (ранее 1,6) и перезаряжается за 1,1 секунды (ранее 0,8 секунды).</p>
+</li>
+<li><p data-note="844">Painted Crossbow теперь перезаряжается за 0,6 секунды (ранее 0,8 секунды).</p>
+</li>
+<li><p data-note="845">Piercing Crossbow теперь совершает 1,55 атаки в секунду (ранее 1,65), а его шанс критического удара составляет 8,5% (ранее 5%).</p>
+</li>
+<li><p data-note="846">Reinforced Crossbow† теперь совершает 1,45 атаки в секунду (ранее 1,55).</p>
+</li>
+<li><p data-note="847">Runeforged Bombard Crossbow теперь совершает 1,6 атаки в секунду (ранее 1,65) и перезаряжается за 0,65 секунды (ранее 0,6 секунды).</p>
+</li>
+<li><p data-note="848">Runeforged Dyad Crossbow теперь совершает 1,55 атаки в секунду (ранее 1,6) и перезаряжается за 0,8 секунды (ранее 1,1 секунды).</p>
+</li>
+<li><p data-note="849">Шанс критического удара Runeforged Sturdy Crossbow теперь составляет 5% (ранее 7%).</p>
+</li>
+<li><p data-note="850">Runemastered Dyad Crossbow теперь совершает 1,55 атаки в секунду (ранее 1,6) и перезаряжается за 0,5 секунды (ранее 0,75 секунды). Его шанс критического удара составляет 10% (ранее 7%).</p>
+</li>
+<li><p data-note="851">Siege Crossbow теперь совершает 1,55 атаки в секунду (ранее 1,65).</p>
+</li>
+<li><p data-note="852">Stout Crossbow теперь совершает 1,45 атаки в секунду (ранее 1,55).</p>
+</li>
+<li><p data-note="853">Sturdy Crossbow теперь совершает 1,45 атаки в секунду (ранее 1,55).</p>
+</li>
+<li><p data-note="854">Twin Crossbow теперь совершает 1,55 атаки в секунду (ранее 1,6) и перезаряжается за 0,8 секунды (ранее 1,1 секунды).</p>
+</li>
+<li><p data-note="855">Varnished Crossbow теперь перезаряжается за 0,6 секунды (ранее 0,8 секунды).</p>
+</li>
+<li><p data-note="856">Для Tense Crossbow теперь требуется 5-й уровень (ранее 4-й).</p>
+</li>
+<li><p data-note="857">Для базовых типов Conqueror Plate†, Corvus Mantle и Arcane Robe† теперь требуется 67-й уровень (ранее 68-й).</p>
+</li>
+<li><p data-note="858">Для следующих базовых типов теперь требуется 61-й уровень (ранее 65-й): Blacksteel Tower Shield†, Death Mask, Duelling Wand†, Ornate Bracers†, Exquisite Vest, Giant Maul, Vile Robe†, Heavy Bow, Helix Spear, Heroic Armour, Sorcerer’s Tiara†, Ornate Gauntlets, Revered Vestments, Torment Club, Utility Wraps и Dragon Sceptre†.</p>
+</li>
+<li><p data-note="859">Для Sanctified Staff теперь требуется 58-й уровень (ранее 56-й).</p>
+</li>
+<li><p data-note="860">Для Execratus Hammer теперь требуется 57-й уровень (ранее 55-й).</p>
+</li>
+<li><p data-note="861">Для Paralysing Staff теперь требуется 54-й уровень (ранее 52-й).</p>
+</li>
+<li><p data-note="862">Для Stratified Targe и Voltfang Talisman теперь требуется 45-й уровень (ранее 46-й).</p>
+</li>
+<li><p data-note="863">Runemastered Gothic Quarterstaff теперь совершает 1,5 атаки в секунду (ранее 1,4), а его базовый шанс критического удара составляет 13% (ранее 12%).</p>
+</li>
+<li><p data-note="864">Добавлено 18 суффиксов, которые могут появляться на оружии.</p>
+</li>
+<li><p data-note="865">У Spiked Club и Runeforged Spiked Club теперь есть собственное свойство, увеличивающее дальность ближнего удара этим оружием на 25%. Изменение действует на новые экземпляры.</p>
+</li>
+<li><p data-note="866">У Plated Mace, Marching Mace, Runeforged Marching Mace и Crown Mace теперь есть собственное свойство, дающее усиленным ударам сотрясения 20–25% шанс вызвать повторный толчок. Изменение действует на новые экземпляры.</p>
+</li>
+<li><p data-note="867">У Brigand Mace теперь есть собственное свойство, позволяющее разрушать 15–25 брони при попадании. Изменение действует на новые экземпляры.</p>
+</li>
+<li><p data-note="868">У Marauding Mace теперь есть собственное свойство, позволяющее разрушать 150–250 брони при попадании. Изменение действует на новые экземпляры.</p>
+</li>
+<li><p data-note="869">У Morning Star теперь есть собственное свойство, дающее 15–20% шанс наложить Riven Armour при попадании по врагу с полностью разрушенной бронёй. Изменение действует на новые экземпляры.</p>
+</li>
+<li><p data-note="870">Собственное свойство Construct Hammer и Fortified Hammer теперь даёт умениям сотрясения 25% шанс создать пересечённую местность (ранее давало 40% шанс ошеломить при попадании). Изменение действует на новые экземпляры.</p>
+</li>
+<li><p data-note="871">Собственное свойство Jade Club и Akoyan Club теперь даёт 1 ед. славы за убийство врага (ранее удары всегда попадали). Изменение действует на новые экземпляры.</p>
+</li>
+<li><p data-note="872">Свойство шанса критического удара на боевом оружии теперь локально увеличивает шанс критического удара этого оружия на 57–66% на 1-м тире (ранее давало +4,41–5% к шансу критического удара). Свойства младших тиров скорректированы соответственно. Изменение действует на новые экземпляры.</p>
+</li>
+<li><p data-note="873">Суффикс of Deconstruction† теперь увеличивает шанс критического удара на 35–40% (ранее на 35–38%). На существующем предмете можно получить более высокое значение с помощью Divine Orb.</p>
+</li>
+<li><p data-note="874">Свойства множителя критического удара больше не появляются на перчатках.</p>
+</li>
+<li><p data-note="875">На перчатках теперь могут появляться свойства шанса критического удара.</p>
+</li>
+<li><p data-note="876">Свойство максимума здоровья на нательной броне теперь даёт +225–250 на 1-м тире (ранее +200–214). Свойства младших тиров скорректированы соответственно.</p>
+</li>
+<li><p data-note="877">Добавлено 16 свойств самоцветов, связанных с <a class="ent" href="https://poe2db.tw/us/Duelist" target="_blank" rel="noopener">Duelist</a>, <a class="ent" href="https://poe2db.tw/us/Shadow" target="_blank" rel="noopener">Shadow</a> и Warrior.</p>
+</li>
+<li><p data-note="878">Добавлено 14 свойств самоцветов Time-Lost Jewel, связанных с <a class="ent" href="https://poe2db.tw/us/Duelist" target="_blank" rel="noopener">Duelist</a>, <a class="ent" href="https://poe2db.tw/us/Shadow" target="_blank" rel="noopener">Shadow</a> и Warrior.</p>
+</li>
+<li><p data-note="879">Радиус действия всех самоцветов, влияющих на пассивные умения в радиусе, уменьшен на 30%. Изменение затрагивает и уникальные, и существующие экземпляры.</p>
+</li>
+<li><p data-note="880">Соответствующее свойство уникального самоцвета Against the Darkness теперь даёт значимым пассивным умениям в радиусе дополнительный бонус +6–8 к духу (ранее +8–12).</p>
+</li>
+<li><p data-note="881">Concentrated Liquid Despair на Emerald теперь увеличивает силу состояний (ранее увеличивал шанс критического удара атаками).</p>
+</li>
+<li><p data-note="882">Concentrated Liquid Despair на Sapphire теперь увеличивает длительность действия умений (ранее увеличивал шанс критического удара чарами).</p>
+</li>
+<li><p data-note="883">Ancient Concentrated Liquid Despair на Emerald теперь увеличивает силу состояний (ранее увеличивал шанс критического удара атаками).</p>
+</li>
+<li><p data-note="884">Ancient Concentrated Liquid Despair на Sapphire теперь увеличивает длительность действия умений (ранее увеличивал шанс критического удара чарами).</p>
+</li>
+<li><p data-note="885">Concentrated Liquid Fear теперь даёт бонус к критическому урону на любом самоцвете (ранее давал скорость боевого клича, критический урон атак или критический урон чар).</p>
+</li>
+<li><p data-note="886">Ancient Concentrated Liquid Fear теперь даёт бонус к критическому урону на любом самоцвете (ранее давал скорость боевого клича, критический урон атак или критический урон чар).</p>
+</li>
+<li><p data-note="887">Ancient Potent Liquid Sorrow на любом Time-Lost Jewel теперь увеличивает радиус действия до большого и уменьшает эффект малых пассивных умений в радиусе на 25% (ранее эффект не уменьшался).</p>
+</li>
+<li><p data-note="888">Свойства «+1 к максимуму префиксов» и «+1 к максимуму суффиксов», которые дают самоцветам Potent Liquid Contempt и Ancient Liquid Contempt, теперь считаются расколотыми.</p>
+</li>
+<li><p data-note="889">Свойство Unstringing† на Time-Lost Jewel теперь увеличивает урон от атак арбалетом на 1–2% (ранее на 2–3%).</p>
+</li>
+<li><p data-note="890">Свойство Gouging† на Time-Lost Jewel теперь увеличивает урон от атак луком на 1–2% (ранее на 2–3%).</p>
+</li>
+<li><p data-note="891">Свойство Time-Lost Jewel, которое добавляет значимым пассивным умениям в радиусе регенерацию доли максимума здоровья в секунду, теперь даёт 0,1–0,15% (ранее 0,03–0,07%).</p>
+</li>
+<li><p data-note="892">Свойства шанса вызвать кровотечение при попадании больше не появляются на самоцветах и самоцветах с радиусом, а также среди результатов осквернения булав и Desecration.</p>
+</li>
+<li><p data-note="893">Свойства шанса ослепить, ошеломить или нанести рану при попадании больше не появляются на самоцветах.</p>
+</li>
+<li><p data-note="894">Свойства скорости атаки на самоцветах теперь действуют на все классы оружия. Свойства скорости атаки для отдельных классов оружия больше не появляются.</p>
+</li>
+<li><p data-note="895">Свойства шанса критического удара больше не появляются на самоцветах.</p>
+</li>
+<li><p data-note="896">Префикс Desecration для жезлов «Сила накладываемого вами кровотечения увеличена на 27–38%» заменён на «Постепенный урон увеличен на 74–89%».</p>
+</li>
+<li><p data-note="897">Собственное свойство Serrated Quiver теперь даёт 15–20% шанс покалечить врага при попадании атакой (ранее давало атакам 20–30% шанс вызвать кровотечение). Изменение действует на новые экземпляры.</p>
+</li>
+<li><p data-note="898">Свойство Desecration, дающее шанс нанести рану при попадании атакой, больше не появляется.</p>
+</li>
+<li><p data-note="899">Собственное свойство поясов теперь даёт +1–2 ячейки для оберегов (ранее +1–3).</p>
+</li>
+<li><p data-note="900">Свойство увеличения урона чар на амулетах теперь даёт 39–45% на 1-м тире (ранее 27–30%). Свойства младших тиров скорректированы соответственно.</p>
+</li>
+<li><p data-note="901">Свойство увеличения урона от огня на кольцах теперь даёт 35–40% на 1-м тире (ранее 27–30%). Свойства младших тиров скорректированы соответственно.</p>
+</li>
+<li><p data-note="902">Свойство увеличения урона от холода на кольцах теперь даёт 35–40% на 1-м тире (ранее 27–30%). Свойства младших тиров скорректированы соответственно.</p>
+</li>
+<li><p data-note="903">Свойство увеличения урона от молнии на кольцах теперь даёт 35–40% на 1-м тире (ранее 27–30%). Свойства младших тиров скорректированы соответственно.</p>
+</li>
+<li><p data-note="904">Свойство увеличения урона хаосом на кольцах теперь даёт 35–40% на 1-м тире (ранее 27–30%). Свойства младших тиров скорректированы соответственно.</p>
+</li>
+<li><p data-note="905">Свойство увеличения скорости сотворения чар на аксессуарах теперь даёт 21–24% на 1-м тире (ранее 25–28%). Свойства младших тиров скорректированы соответственно.</p>
+</li>
+<li><p data-note="906">Свойство увеличения скорости сотворения чар на жезлах и фокусах теперь даёт 28–30% на 1-м тире (ранее 33–35%). Свойства младших тиров скорректированы соответственно.</p>
+</li>
+<li><p data-note="907">Свойство увеличения скорости сотворения чар на посохах теперь даёт 43–48% на 1-м тире (ранее 50–52%). Свойства младших тиров скорректированы соответственно.</p>
+</li>
+<li><p data-note="908">Суффикс of Cremation†, добавляющий урон от огня к атакам, больше не появляется на колчанах.</p>
+</li>
+<li><p data-note="909">Суффикс of Entombment†, добавляющий урон от холода к атакам, больше не появляется на колчанах.</p>
+</li>
+<li><p data-note="910">Суффикс of Electrocution†, добавляющий урон от молнии к атакам, больше не появляется на колчанах.</p>
+</li>
+<li><p data-note="911">Свойство увеличения скорости снарядов на колчанах теперь даёт 36–40% на 1-м тире (ранее 42–46%). Свойства младших тиров скорректированы соответственно.</p>
+</li>
+<li><p data-note="912">Свойство увеличения урона умений лука на колчанах теперь даёт 41–45% на 1-м тире (ранее 51–58%). Свойства младших тиров скорректированы соответственно.</p>
+</li>
+<li><p data-note="913">Собственное свойство Toxic Quiver теперь увеличивает силу накладываемого вами отравления на 15–25% (ранее давало 20–30% шанс отравить при попадании атакой).</p>
+</li>
+<li><p data-note="914">Свойство Amanamu's, дающее шанс ошеломить при попадании, больше не появляется на перчатках.</p>
+</li>
+<li><p data-note="915">Lament Amulet, Portent Amulet, Absent Amulet и Corona Amulet, создаваемые через Genesis Tree, теперь могут иметь редкость выше обычной.</p>
+</li>
+<li><p data-note="916">Свойства предметов, которые одновременно являются ремесленными и расколотыми, теперь легче различить визуально.</p>
+</li>
+</ul>
+<h2 id="s14" data-note="917">Изменения монстров</h2>
+<ul>
+<li><p data-note="918">Базовая длительность кровотечения на монстрах теперь составляет 8 секунд (ранее 5 секунд). Для игроков и приспешников сохраняется прежняя длительность.</p>
+</li>
+<li><p data-note="919">При первой победе над Rattlecage, the Earthbreaker в Trial of the Sekhemas теперь выпадает Uncut Spirit Gem.</p>
+</li>
+<li><p data-note="920">У приручённого Mighty Silverfist базовый шанс критического удара теперь составляет 15% (ранее 25%). Его дополнительный критический урон убран.</p>
+</li>
+<li><p data-note="921">У приручённого Zekoa, the Headcrusher базовый шанс критического удара теперь составляет 15% (ранее 25%). Его дополнительный критический урон убран.</p>
+</li>
+<li><p data-note="922">У приручённого Quadrilla Sergeant базовый шанс критического удара теперь составляет 15% (ранее 25%). Его дополнительный критический урон убран.</p>
+</li>
+<li><p data-note="923">Ball Lightning у некоторых монстров, призванных в виде призраков, например у Powered Zealot, теперь может поражать летящих врагов.</p>
+</li>
+</ul>
+<h2 id="s15" data-note="924">Изменения заданий</h2>
+<ul>
+<li><p data-note="925">После удаления интерлюдий отключены задания Recruiting the Ezomytes†, Recruiting the Maraketh†, Recruiting the Vaal†, Clearing the Way†, Howling Winds† и The Siege of Oriath†.</p>
+</li>
+<li><p data-note="926">В первом акте Renly теперь выдаёт задание Finding the Forge после того, как Hooded One исцелится в <a class="ent" href="https://poe2db.tw/us/Clearfell" target="_blank" rel="noopener">Clearfell</a>. Ранее задание начиналось после того, как Hooded One освобождали из Tree of Souls.</p>
+</li>
+</ul>
+<h2 id="s16" data-note="927">Изменения интерфейса</h2>
+<ul>
+<li><p data-note="928">При наведении на значок доступного умения в меню умений теперь открывается такая же подсказка, как на панели быстрого доступа. Наведение на камни работает по-прежнему.</p>
+</li>
+<li><p data-note="929">В информационной панели умений теперь можно выбрать умения, даруемые камнями поддержки, и посмотреть их урон и другие характеристики.</p>
+</li>
+<li><p data-note="930">Чтобы взаимодействовать с ключевыми словами на табличках с названиями сейфов в области, теперь нужно удерживать клавишу подробного описания (по умолчанию Alt).</p>
+</li>
+<li><p data-note="931">Уведомления о пассивных умениях Атласа теперь можно закрывать правой кнопкой мыши.</p>
+</li>
+<li><p data-note="932">При последовательном применении валюты стопки расходуются в порядке, обратном их добавлению в инвентарь. Игра полностью расходует одну стопку перед переходом к следующей. Ранее валюта поочерёдно бралась из разных стопок.</p>
+</li>
+<li><p data-note="933">В быстром поиске на внутриигровом рынке отключены фильтры, которые обычно не используются.</p>
+</li>
+<li><p data-note="934">При открытии внутриигрового рынка курсор автоматически переходит в поле поиска предметов. Клавиша Enter запускает поиск.</p>
+</li>
+<li><p data-note="935">Фильтры поиска в интерфейсе рынка теперь можно включать и отключать.</p>
+</li>
+<li><p data-note="936">Эффекты поворота камеры, уведомления об эффектах на панели умений, отображение эффектов флаконов и экранные эффекты Runic Ward теперь всегда включены. Соответствующие переключатели удалены.</p>
+</li>
+<li><p data-note="937">Если у монстра с сущностями их больше пяти, в подписи отображаются первые пять и строка «…и ещё X сущностей».</p>
+</li>
+<li><p data-note="938">В интерфейсе для клавиатуры и мыши появилась настройка, разделяющая сферу здоровья на отдельные индикаторы здоровья и энергетического щита.</p>
+</li>
+<li><p data-note="939">В настройках управления теперь можно изменить сочетание клавиш для закрепления всплывающей подсказки.</p>
+</li>
+<li><p data-note="940">При использовании геймпада в меню настроек скрываются параметры клавиатуры и мыши. При использовании клавиатуры и мыши скрываются настройки геймпада.</p>
+</li>
+<li><p data-note="941">В подсказке предмета Waystone теперь указан уровень монстров в целевой области.</p>
+</li>
+<li><p data-note="942">Миражи игроков и другие призрачные копии больше не отображаются на мини-карте.</p>
+</li>
+<li><p data-note="943">В интерфейсе геймпада теперь можно пользоваться мышью в меню пассивных умений, инвентаря, персонажа, умений, рынка и обмена валюты.</p>
+</li>
+<li><p data-note="944">Подсказка камня поддержки теперь показывает, может ли он усилить эффект уже установленного умения поддержки.</p>
+</li>
+<li><p data-note="945">При наведении в режиме «Применение на себя» с геймпада теперь учитывается направление взгляда персонажа (ранее учитывалось направление движения).</p>
+</li>
+<li><p data-note="946">Дополнительно изменены параметры наведения умений при игре с геймпадом.</p>
+</li>
+<li><p data-note="947">Обновлена панель испытаний в режиме геймпада.</p>
+</li>
+<li><p data-note="948">В режиме геймпада теперь можно отключить предварительный просмотр персонажа в полноэкранных меню.</p>
+</li>
+<li><p data-note="949">В интерфейсе приспешников в режиме геймпада появился режим группировки.</p>
+</li>
+<li><p data-note="950">В интерфейсе группы в режиме геймпада появился компактный режим.</p>
+</li>
+<li><p data-note="951">Для локальной совместной игры добавлен интерфейс рынка с отдельными панелями.</p>
+</li>
+<li><p data-note="952">Обновлены визуальные эффекты свойств разломов Desecration.</p>
+</li>
+<li><p data-note="953">Изменены шрифт и насыщенность цвета текста в чате.</p>
+</li>
+</ul>
+<h2 id="s17" data-note="954">Изменения косметических предметов магазина</h2>
+<ul>
+<li><p data-note="955">Все оставшиеся эффекты следов из магазина теперь доступны в Path of Exile 2 после полного релиза.</p>
+</li>
+<li><p data-note="956">Убежище ExileCon 2023 Hideout из магазина теперь доступно в Path of Exile 2 после полного релиза.</p>
+</li>
+<li><p data-note="957">Косметический эффект Shockburst Rounds переименован в Galvanic Rounds† и теперь применяется к камню Galvanic Rounds† в связи с изменениями этого камня.</p>
+</li>
+<li><p data-note="958">Косметический эффект Galvanic Rounds† переименован в Shockburst Shards† и теперь применяется к камню Shockburst Shards†.</p>
+</li>
+</ul>
+<h2 id="s18" data-note="959">Исправления ошибок</h2>
+<ul>
+<li><p data-note="960">Исправлена ошибка, из-за которой камень поддержки Skittering Stone неправильно наследовал уровень основного камня.</p>
+</li>
+<li><p data-note="961">Исправлена ошибка, из-за которой осколки Shockburst Shards† (прежнее название Galvanic Shards) не сходились на врагах, хотя в описании говорилось обратное.</p>
+</li>
+<li><p data-note="962">Исправлена ошибка, из-за которой свойства скорости умений не влияли на некоторые умения без тегов «Атака» и «Чары».</p>
+</li>
+<li><p data-note="963">Исправлена ошибка, из-за которой скорость атаки не влияла на затраты ресурсов следующих поддерживаемых атак: Gathering Storm, Perfect Strike, Shield Charge и Oil Barrage.</p>
+</li>
+<li><p data-note="964">Исправлена ошибка, из-за которой базовая скорость атаки умения неверно влияла на расход маны в секунду у поддерживаемых умений.</p>
+</li>
+<li><p data-note="965">Исправлена ошибка, из-за которой свойства урона по области не влияли на умение Восхождения <a class="ent" href="https://poe2db.tw/us/Acolyte_of_Chayula" target="_blank" rel="noopener">Acolyte of Chayula</a> Void Illusion.</p>
+</li>
+<li><p data-note="966">Исправлена ошибка, из-за которой минимальное усиление от Azmerian Spirits прибавлялось к усилению духов после их высвобождения. Теперь это значение задаёт только нижнюю границу усиления.</p>
+</li>
+<li><p data-note="967">Исправлена ошибка, из-за которой от ударов Voltaic Barrier нельзя было уклониться.</p>
+</li>
+<li><p data-note="968">Исправлена ошибка, из-за которой Magma Barrier и Fortifying Cry не считались умениями щита.</p>
+</li>
+<li><p data-note="969">Исправлена редкая ошибка, из-за которой <a class="ent" href="https://poe2db.tw/us/Sorcery_Ward" target="_blank" rel="noopener">Sorcery Ward</a>, даруемое пассивным умением Восхождения <a class="ent" href="https://poe2db.tw/us/Witchhunter" target="_blank" rel="noopener">Witchhunter</a> <a class="ent" href="https://poe2db.tw/us/Obsessive_Rituals" target="_blank" rel="noopener">Obsessive Rituals</a>, не обновляло максимальную прочность барьера.</p>
+</li>
+</ul>
+
+
+  </article>
+</main>
+<footer>
+  <p>Неофициальный перевод для сообщества Path of Exile 2.</p>
+  <p><a href="https://poe2db.tw/cn/Version_1.0.0">Китайский оригинал патчноута на PoE2DB</a> · <a href="https://poe2db.tw/us/Conquerors_of_Wraeclast_league">Английские материалы по лиге на PoE2DB</a></p>
+  <p>Материалы PoE2DB Wiki доступны на условиях <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/">CC BY-NC-SA 3.0</a>, если не указано иное. Path of Exile 2 принадлежит Grinding Gear Games.</p>
+</footer>
+<a class="top" href="#top" aria-label="Вернуться к началу">Наверх ↑</a>
+</body>
+</html>
